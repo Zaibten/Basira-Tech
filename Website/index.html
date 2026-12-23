@@ -2384,8 +2384,36 @@ footer.site{border-radius:40px 40px 0 0}
 @media(min-width:1151px){nav.main a.l{padding-inline:10px;white-space:nowrap}}
 nav.main a.l.on{color:#1d4ed8;background:#1d4ed814;box-shadow:inset 0 -2px 0 #1d4ed8}
 </style>
+<style>
+#ldr{position:fixed;inset:0;z-index:99999;display:grid;place-content:center;justify-items:center;gap:28px;overflow:hidden;background:radial-gradient(circle at 50% 45%,#12245c,#070D1F 65%);animation:ldrOff 0s 6s forwards;transition:opacity .7s,clip-path .9s cubic-bezier(.7,0,.2,1),visibility .9s;clip-path:circle(150% at 50% 50%)}
+#ldr.done{opacity:0;visibility:hidden;clip-path:circle(0 at 50% 50%)}
+.l-orb{position:relative;width:170px;height:170px;display:grid;place-items:center}
+.l-orb i{position:absolute;inset:0;border-radius:50%;border:2px solid transparent;border-top-color:#055BFD;border-right-color:#6EC1FF;animation:lSpin 1.4s linear infinite}
+.l-orb i:nth-child(2){inset:16px;animation:lSpin 2s linear infinite reverse;border-top-color:#6EC1FF;border-right-color:transparent}
+.l-orb i:nth-child(3){inset:-16px;border:1px dashed #7FB2FF55;animation:lSpin 9s linear infinite}
+.l-orb i:nth-child(3)::after{content:"";position:absolute;top:-5px;left:50%;width:10px;height:10px;border-radius:50%;background:#6EC1FF;box-shadow:0 0 16px 4px #055BFD}
+.l-orb img{width:88px;height:88px;border-radius:50%;animation:lFloat 1.6s ease-in-out infinite,lGlow 1.6s ease-in-out infinite}
+.l-name{display:flex;font:800 1.9rem var(--display,system-ui);color:#fff;letter-spacing:.14em}
+.l-name b{display:inline-block;opacity:0;animation:lUp .6s cubic-bezier(.2,1.6,.4,1) forwards;animation-delay:calc(var(--i)*.08s)}
+.l-name b:nth-child(n+7){color:#6EC1FF}
+.l-bar{width:220px;height:4px;border-radius:9px;background:#ffffff1f;overflow:hidden}
+.l-bar span{display:block;height:100%;background:linear-gradient(90deg,#055BFD,#6EC1FF,#055BFD);background-size:200%;transform-origin:left;animation:lFill 2s ease-out forwards,lShine 1s linear infinite}
+#ldr u{position:absolute;bottom:-12px;left:var(--x);width:6px;height:6px;border-radius:50%;background:#6EC1FF;opacity:0;animation:lRise 3s var(--d) linear infinite}
+@keyframes lSpin{to{transform:rotate(360deg)}}
+@keyframes lFloat{50%{translate:0 -8px}}
+@keyframes lGlow{50%{box-shadow:0 0 44px 10px #055BFD99}}
+@keyframes lUp{from{opacity:0;transform:translateY(24px) rotate(12deg)}to{opacity:1;transform:none}}
+@keyframes lFill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes lShine{to{background-position:-200% 0}}
+@keyframes lRise{20%{opacity:.8}to{transform:translateY(-100vh);opacity:0}}
+@keyframes ldrOff{to{visibility:hidden}}
+@media (prefers-reduced-motion:reduce){#ldr *{animation:none!important;opacity:1}#ldr u{display:none}}
+</style>
 </head>
 <body>
+<div id="ldr" role="status" aria-label="Loading"><u style="--x:8%;--d:0s"></u><u style="--x:19%;--d:1.2s"></u><u style="--x:31%;--d:0.5s"></u><u style="--x:44%;--d:2s"></u><u style="--x:58%;--d:0.9s"></u><u style="--x:69%;--d:1.7s"></u><u style="--x:81%;--d:0.2s"></u><u style="--x:92%;--d:1.4s"></u><div class="l-orb"><i></i><i></i><i></i><img src="assets/img-9220d0d7.png" alt=""></div><div class="l-name" aria-hidden="true"><b style="--i:0">B</b><b style="--i:1">A</b><b style="--i:2">S</b><b style="--i:3">I</b><b style="--i:4">R</b><b style="--i:5">A</b><b style="--i:6">T</b><b style="--i:7">E</b><b style="--i:8">C</b><b style="--i:9">H</b></div><div class="l-bar"><span></span></div></div>
+<script>(function(){var t=Date.now(),l=document.getElementById("ldr");function off(){setTimeout(function(){l.classList.add("done")},Math.max(0,2200-(Date.now()-t)))}addEventListener("load",off);setTimeout(off,4500)})();</script>
+
 <script>document.documentElement.classList.add("js")</script>
 <div class="progress" id="progress"></div>
 <div class="notice">BasiraTech: <b>Building Intelligence. Creating Impact.</b> Call or WhatsApp <a href="tel:+923490019446">+92 349 0019446</a></div>
