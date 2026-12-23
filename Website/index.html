@@ -2312,7 +2312,71 @@ footer.site{border-radius:40px 40px 0 0}
 /* team always visible */
 #team .tm,#team .tm.wait,#team .tm *{animation:none!important;opacity:1!important;transform:none!important;clip-path:none!important;translate:none!important}
 #team .tm img{scale:1}#team .tm:hover img{scale:1.05}
-</style><style>#team figcaption,#team.team-sec figcaption{color:#fff!important}</style></head>
+</style><style>#team figcaption,#team.team-sec figcaption{color:#fff!important}</style><style>
+/* faq */
+#faq .faq{max-width:860px;grid-template-columns:minmax(0,1fr);gap:14px;interpolate-size:allow-keywords}
+#faq details{padding:0 clamp(16px,3vw,28px);border:1px solid #1d4ed826;border-radius:18px;background:#fff;overflow:hidden;transition:translate .35s,box-shadow .35s,border-color .35s,opacity .6s}
+#faq details:hover{border-color:#1d4ed880;translate:0 -3px}
+#faq details[open]{border-color:#1d4ed8;background:linear-gradient(160deg,#fff 40%,#eaf1ff);box-shadow:0 22px 44px -26px #1d4ed8aa}
+#faq summary{padding:20px 0;align-items:center;gap:16px;font-size:clamp(1rem,2.4vw,1.2rem);line-height:1.4}
+#faq summary::after{flex:0 0 34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#1d4ed814;transition:rotate .35s,background .35s,color .35s}
+#faq details[open] summary::after{transform:none;rotate:135deg;background:#1d4ed8;color:#fff}
+#faq details p{margin:0;padding-bottom:22px;line-height:1.7;overflow-wrap:anywhere}
+#faq details::details-content{height:0;overflow:clip;transition:height .4s ease,content-visibility .4s allow-discrete}
+#faq details[open]::details-content{height:auto}
+/* process timeline */
+.pr-sub{text-align:center;max-width:44ch;margin:-28px auto 0;color:var(--muted);font-size:1.12rem}
+#process .pr{--p:1;position:relative;counter-reset:s;grid-template-columns:minmax(0,1fr);gap:18px;padding-left:56px}
+#process .pr::before,#process .pr::after{content:"";position:absolute;left:18px;top:0;bottom:0;width:4px;border-radius:4px;background:#1d4ed81f}
+#process .pr::after{background:linear-gradient(#1d4ed8,#38bdf8);transform:scaleY(var(--p));transform-origin:top}
+#process .pr li{counter-increment:s;position:relative;z-index:1;animation:none;border:1px solid #1d4ed824;border-radius:20px;padding:24px;background:#fff;transition:translate .4s,box-shadow .4s,background .4s,color .4s,opacity .6s}
+#process .pr li::before{content:counter(s);position:absolute;left:-56px;top:20px;z-index:1;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:#fff;border:3px solid #1d4ed840;color:#1d4ed8;transition:.4s}
+#process .pr h3{margin:0 0 8px;font-size:1.35rem}#process .pr p{margin:0}
+#process .pr li.lit{background:linear-gradient(145deg,#071233,#1d4ed8);color:#fff;box-shadow:0 24px 44px -24px #1d4ed8}
+#process .pr li.lit h3,#process .pr li.lit p{color:#fff}
+#process .pr li.lit::before{background:#1d4ed8;border-color:#fff;color:#fff;scale:1.15;box-shadow:0 0 0 7px #1d4ed826}
+@media(min-width:900px){
+#process .pr{grid-template-columns:repeat(4,minmax(0,1fr));padding:68px 0 0}
+#process .pr::before,#process .pr::after{left:0;right:0;top:18px;bottom:auto;width:auto;height:4px}
+#process .pr::after{background:linear-gradient(90deg,#1d4ed8,#38bdf8);transform:scaleX(var(--p));transform-origin:left}
+#process .pr li::before{left:24px;top:-68px}
+#process .pr li.lit{translate:0 -6px}}
+/* scrolling words band */
+.kt{overflow:hidden;padding:36px 0;user-select:none}
+.kt p{margin:0;white-space:nowrap;width:max-content;font:800 clamp(2.4rem,8vw,6rem)/1.15 var(--display);letter-spacing:-.03em;color:#1d4ed8;will-change:translate}
+.kt p+p{color:transparent;-webkit-text-stroke:1.5px #1d4ed8}
+.kt span{margin-right:.6em}
+@media(prefers-reduced-motion:reduce){#faq details,#faq details::details-content,#process .pr li{transition:none}}
+</style>
+<style>
+/* elegant layer */
+::selection{background:#1d4ed8;color:#fff}
+.head h2,h3{text-wrap:balance}p{text-wrap:pretty}
+.bs{overflow:clip}
+.btn,.cta-f{border-radius:999px}
+#faq details,.ab,#process .pr li{box-shadow:0 1px 2px #0712330a,0 16px 40px -32px #07123355}
+.rail{position:fixed;right:18px;top:50%;translate:0 -50%;z-index:55;display:none;gap:10px;justify-items:end}
+.rail a{width:8px;height:8px;border-radius:9px;background:#8aa0c8;box-shadow:0 0 0 2px #fff9;transition:height .35s,background .35s}
+.rail a.on{height:30px;background:#1d4ed8}
+@media(min-width:1280px){.rail{display:grid}}
+.mark{overflow:clip;text-align:center;padding-top:40px;font:800 clamp(3rem,15.5vw,14rem)/1.05 var(--display);letter-spacing:-.05em;user-select:none}
+.mark span{display:block;background:linear-gradient(#1d4ed8,#1d4ed810);-webkit-background-clip:text;background-clip:text;color:transparent}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+ main .head h2::after{animation:el-line linear both;animation-timeline:view();animation-range:entry 20% cover 40%}
+ .abg .ab{animation:el-card linear both;animation-timeline:view();animation-range:entry 0% cover 32%}
+ .abg .ab:nth-child(even){animation-range:entry 10% cover 38%}
+ .bro{animation:el-open linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+ .stats>div{animation:el-card linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+ .pk-tabs button{animation:el-pop linear both;animation-timeline:view();animation-range:entry 0% cover 25%}
+ .mark span{animation:el-mark linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+}}
+@keyframes el-line{from{scale:0 1}to{scale:1 1}}
+@keyframes el-card{from{scale:.86;rotate:x 28deg}to{scale:1;rotate:x 0deg}}
+@keyframes el-open{from{clip-path:inset(12% 18% round 40px);scale:.94}to{clip-path:inset(0 round 24px);scale:1}}
+@keyframes el-pop{from{scale:.6}to{scale:1}}
+@keyframes el-mark{from{translate:0 80%}to{translate:0 0}}
+</style>
+</head>
 <body>
 <script>document.documentElement.classList.add("js")</script>
 <div class="progress" id="progress"></div>
@@ -2399,7 +2463,8 @@ footer.site{border-radius:40px 40px 0 0}
   </div>
 </section>
 
-<section class="blk" id="process"><div class="wrap"><div class="head center"><h2>From idea to working product</h2></div><ol class="pr"><li class="an"><h3>Discuss</h3><p>Tell us the problem and who it affects.</p></li><li class="an"><h3>Plan</h3><p>We agree on scope, approach and milestones.</p></li><li class="an"><h3>Build</h3><p>You see working progress and give feedback.</p></li><li class="an"><h3>Deliver</h3><p>We hand over, test with you and plan next steps.</p></li></ol></div></section>
+<section class="blk" id="process"><div class="wrap"><div class="head center"><h2>From idea to working product</h2></div><p class="pr-sub">Four clear steps, and you see progress along the way.</p><ol class="pr"><li class="an"><h3>Discuss</h3><p>Tell us the problem and who it affects.</p></li><li class="an"><h3>Plan</h3><p>We agree on scope, approach and milestones.</p></li><li class="an"><h3>Build</h3><p>You see working progress and give feedback.</p></li><li class="an"><h3>Deliver</h3><p>We hand over, test with you and plan next steps.</p></li></ol></div></section>
+<div class="kt" aria-hidden="true"><p><span>Robots that move.</span><span>Agents that work.</span><span>Vision that understands.</span><span>Robots that move.</span><span>Agents that work.</span><span>Vision that understands.</span><span>Robots that move.</span><span>Agents that work.</span><span>Vision that understands.</span></p><p><span>Discuss.</span><span>Plan.</span><span>Build.</span><span>Deliver.</span><span>Discuss.</span><span>Plan.</span><span>Build.</span><span>Deliver.</span><span>Discuss.</span><span>Plan.</span><span>Build.</span><span>Deliver.</span></p></div>
 <section class="blk" id="faq"><div class="wrap faq"><div class="head center"><h2>Common questions</h2></div><details class="an"><summary>What can BasiraTech help with?</summary><p>Robotics, agentic AI, computer vision, language model fine-tuning, and simulation and data work.</p></details><details class="an"><summary>What is Basirat?</summary><p>Our accessibility app that helps visually impaired people understand indoor surroundings through voice.</p></details><details class="an"><summary>I only have an idea. Can I still get in touch?</summary><p>Yes. Describe the problem in the enquiry form and we can discuss it from there.</p></details><details class="an"><summary>How do I contact you?</summary><p>Use the form below, or call or WhatsApp +92 349 0019446.</p></details></div></section>
 <section class="blk" id="contact" style="padding-top:0">
   <div class="wrap contact">
@@ -2447,6 +2512,7 @@ footer.site{border-radius:40px 40px 0 0}
     <a class="btn primary" id="mBuy" target="_blank" rel="noopener" href="#">Discuss a similar project</a>
   </div>
 </dialog>
+<div class="mark" aria-hidden="true"><span>BasiraTech</span></div>
 <footer class="site">
   <div class="wrap">
     <div class="fcols">
@@ -3144,5 +3210,32 @@ const h=document.getElementById("home"),g=document.createElement("div");g.classN
 h.addEventListener("pointermove",e=>{const r=h.getBoundingClientRect();g.style.setProperty("--gx",e.clientX-r.left+"px");g.style.setProperty("--gy",e.clientY-r.top+"px")})})();
 </script><script>
 document.querySelectorAll(".lead,.ki,.sup").forEach(p=>{const w=p.textContent.split(" ");p.textContent="";w.forEach((t,i)=>{const e=document.createElement("span");e.className="wd";e.textContent=t;e.style.animationRange=`entry ${20+i/w.length*40}% cover ${30+i/w.length*20}%`;p.append(e," ")})});
-</script></body>
+</script><script>
+(function(){
+document.querySelectorAll("#faq details").forEach(d=>d.name="faq");
+if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+const pr=document.querySelector("#process .pr"),li=[...pr.children],kt=document.querySelector(".kt"),rows=[...kt.children];
+let busy=false;
+function draw(){busy=false;const h=innerHeight,r=pr.getBoundingClientRect(),wide=innerWidth>=900;
+ const p=Math.min(1,Math.max(0,wide?(h*.85-r.top)/(h*.5):(h*.65-r.top)/r.height));
+ pr.style.setProperty("--p",p);
+ li.forEach((e,i)=>e.classList.toggle("lit",wide?p>i/li.length+.05:p*r.height>e.offsetTop+30));
+ const k=kt.getBoundingClientRect();
+ if(k.top<h&&k.bottom>0){const x=(h-k.top)*.45;rows[0].style.translate=-x+"px";rows[1].style.translate=(x-600)+"px"}}
+function q(){if(!busy){busy=true;requestAnimationFrame(draw)}}
+addEventListener("scroll",q,{passive:true});addEventListener("resize",q);draw();
+})();
+</script>
+<script>
+(function(){
+const ids=[["home","Home"],["about","About"],["services","Services"],["basirat","Basirat"],["process","Process"],["faq","Questions"],["contact","Contact"]].filter(a=>document.getElementById(a[0]));
+const nav=document.createElement("nav");nav.className="rail";nav.setAttribute("aria-label","Page sections");
+nav.innerHTML=ids.map(a=>`<a href="#${a[0]}" aria-label="${a[1]}" title="${a[1]}"></a>`).join("");document.body.append(nav);
+function mark(){let k=0;ids.forEach((a,i)=>{if(document.getElementById(a[0]).getBoundingClientRect().top<innerHeight/2)k=i});[...nav.children].forEach((e,i)=>e.classList.toggle("on",i===k))}
+addEventListener("scroll",mark,{passive:true});mark();
+if(matchMedia("(prefers-reduced-motion: reduce)").matches||!matchMedia("(pointer:fine)").matches)return;
+document.querySelectorAll(".btn").forEach(b=>{b.addEventListener("pointermove",e=>{const r=b.getBoundingClientRect();b.style.translate=`${(e.clientX-r.left-r.width/2)*.15}px ${(e.clientY-r.top-r.height/2)*.25}px`});b.addEventListener("pointerleave",()=>b.style.translate="")});
+})();
+</script>
+</body>
 </html>
