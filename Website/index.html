@@ -367,14 +367,13 @@ footer{text-align:center;padding:30px 20px 90px;font-weight:700}
 .vids{padding:80px clamp(16px,6vw,100px);text-align:center;background:#fff}.vids h2{font-size:clamp(30px,4.4vw,52px);margin-bottom:30px}
 .vids>div{display:grid;grid-template-columns:1fr 2fr 1fr;gap:20px;align-items:center}.vids figure{margin:0;transition:translate .8s,opacity .8s}.vids:not(.on) figure{opacity:0;translate:0 50px}
 .vids video{width:100%;max-height:70svh;border-radius:22px;background:#0a1530;box-shadow:0 24px 44px rgba(10,30,80,.2)}.vids figcaption{font-weight:700;margin-top:10px}
-#team{background:#f5f8ff}.mt{margin-top:56px}.tm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:920px;margin:30px auto 0}
+#team{background:#fff}.st-people img{object-fit:cover;object-position:top}.mt{margin-top:56px}.tm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:920px;margin:30px auto 0}
 .tm-grid figure{margin:0;background:#fff;border-radius:24px;padding:10px;box-shadow:0 18px 50px #07123314;transition:opacity .7s calc(var(--i)*.1s),transform .7s calc(var(--i)*.1s)}.st:not(.in) figure{opacity:0;transform:translateY(40px)}
 .tm-grid img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:18px;display:block}.tm-grid figcaption{margin-top:10px;background:#070d1f;color:#fff;border-radius:16px;padding:12px}.tm-grid b,.tm-grid span{display:block}.tm-grid span{color:#8fc0ff;font-size:14px}
 footer{background:linear-gradient(180deg,#050a18,#03060f);color:#b0bcd8;border-radius:40px 40px 0 0;padding:64px clamp(20px,7vw,110px) 90px;text-align:left}
-.fc{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:30px}.fc h4{color:#fff;margin:0 0 12px}.fc>div:not(:first-child)>a{display:block;margin:8px 0;overflow-wrap:anywhere}.fc .brand{color:#fff}.fs{display:flex;gap:10px}.fs a{border:1px solid #2b3a66;border-radius:12px;padding:10px 13px;font-weight:700}
+.fc{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:30px}.fc h4{color:#fff;margin:0 0 12px}.fc>div:not(:first-child)>a{display:block;margin:8px 0;overflow-wrap:anywhere}.fc .brand{color:#fff}.fs{display:flex;flex-wrap:wrap;gap:10px}.fs a{border:1px solid #2b3a66;border-radius:12px;padding:10px 13px;font-weight:700}
 .fb{border-top:1px solid #1c2746;margin-top:36px;padding-top:20px;font-size:14px}
 .prog{position:fixed;top:0;left:0;height:4px;width:100%;background:#0b5cff;transform-origin:0 0;transform:scaleX(0);z-index:40}
-@media(max-width:900px){.hero .chips{display:flex!important;justify-content:center;gap:6px}.hero .chips span{font-size:12px;padding:8px 10px}}
 @media(max-width:900px){.vids>div{grid-template-columns:1fr}.vids figure{max-width:420px;width:100%;margin:auto}.tm-grid{grid-template-columns:1fr 1fr;gap:12px}.fc{grid-template-columns:1fr 1fr}}
 
 /* ===== loader ===== */
@@ -401,14 +400,6 @@ footer{background:linear-gradient(180deg,#050a18,#03060f);color:#b0bcd8;border-r
 @keyframes lRise{20%{opacity:.8}to{transform:translateY(-100vh);opacity:0}}
 @keyframes ldrOff{to{visibility:hidden}}
 @media (prefers-reduced-motion:reduce){#ldr *{animation:none!important;opacity:1}#ldr u{display:none}}
-/* ===== hero video ===== */
-.hero{display:grid!important;grid-template-columns:1.2fr .8fr;align-items:center;height:auto!important;min-height:calc(100svh - 72px)!important}
-.hero .copy{display:flex!important;padding:40px 20px!important}
-.h3d{position:relative;perspective:1100px;display:grid;place-items:center;padding:24px}
-.h3d-box{transform:rotateY(var(--ry,-12deg)) rotateX(var(--rx,4deg));transform-style:preserve-3d;transition:transform .25s;animation:floaty 6s ease-in-out infinite;border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -20px rgba(11,40,120,.45);line-height:0;background:#0a1530}
-.h3d video{display:block;max-width:100%;max-height:min(72svh,640px);width:auto;height:auto}
-@keyframes floaty{50%{translate:0 -14px}}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.h3d video{max-height:60svh}}
 /* ===== added sections ===== */
 #why,#how,#pick,#process,#testing,#faq{padding:80px clamp(18px,6vw,100px)}
 #how{display:block!important}
@@ -448,16 +439,6 @@ footer{background:linear-gradient(180deg,#050a18,#03060f);color:#b0bcd8;border-r
 #cq{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px}#cq button{font:inherit;font-size:13px;border:1px solid #b8ccf5;background:#fff;color:var(--navy);border-radius:99px;padding:6px 11px;cursor:pointer}
 #cbform{display:flex;gap:8px;padding:12px}#cin{flex:1;min-width:0;border:1px solid #b8ccf5;border-radius:99px;padding:10px 14px;font:inherit}#cbform button{border:0;border-radius:99px;background:var(--blue);color:#fff;padding:0 16px}
 
-/* ===== hero showcase ===== */
-.h3d{min-height:min(84svh,740px)}
-.h3d-box{border:9px solid #0a1530;border-radius:40px;z-index:2;box-shadow:0 50px 90px -20px rgba(11,60,200,.55),0 0 0 2px #8fb4ff}
-.h3d video{max-height:min(76svh,700px)}
-.ring{position:absolute;width:min(520px,92%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(11,92,255,.28),transparent 68%);border:1px solid rgba(11,92,255,.25);animation:pulse 4s ease-in-out infinite}
-.ring.r2{width:min(400px,72%);animation-delay:-2s}
-@keyframes pulse{50%{transform:scale(1.12);opacity:.55}}
-.tag3{position:absolute;z-index:3;background:rgba(255,255,255,.94);padding:10px 16px;border-radius:99px;font-weight:700;font-size:14px;box-shadow:0 12px 28px rgba(10,30,90,.2);animation:floaty 5s ease-in-out infinite}
-.t1{left:2%;top:18%}.t2{right:2%;top:30%;animation-delay:-1.2s}.t3{left:3%;bottom:26%;animation-delay:-2.4s}.t4{right:3%;bottom:14%;animation-delay:-3.6s}
-@media(max-width:900px){.tag3{font-size:11px;padding:7px 10px}}
 /* ===== 3D scroll video showcase ===== */
 #see.vids{overflow:clip;height:340vh;padding:0;background:radial-gradient(circle at 50% 45%,#17327a,#060c20 70%);color:#fff}
 #see .v-pin{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px}
@@ -469,186 +450,186 @@ footer{background:linear-gradient(180deg,#050a18,#03060f);color:#b0bcd8;border-r
 .v-dots{display:flex;gap:10px}.v-dots i{width:10px;height:10px;border-radius:9px;background:#4a5d91;transition:.4s}.v-dots i.on{width:34px;background:#6ea8ff}
 #film .ctl{display:none}#film video{pointer-events:none}
 @media(prefers-reduced-motion:reduce){#see.vids{height:auto}#see .v-pin{position:static;height:auto;padding:40px 0}#see .v-stage{height:auto;display:grid;gap:30px;justify-items:center}#see figure{position:static;transform:none!important;opacity:1!important}#film .ctl{display:flex}}
-:is(#featured,#projects,#modal,#founder){--paper: #F4F7FD; --surface: #fff; --ink: #0A0F1C; --muted: #4F5B75; --line: #D0D7E8; --accent: #055BFD; --accent-d: #0343C4; --accent-soft: #E8ECFF; --soft: #7FB2FF; --navy: #070D1F; --navy-2: #111A36; --gold: #6EC1FF; --ok: #12A66A; --wa: #25D366; --display: "Bricolage Grotesque","Segoe UI",system-ui,sans-serif; --body: "DM Sans","Segoe UI",system-ui,sans-serif; --h: 72px; --shadow-sm: 0 4px 16px -6px rgba(11,18,32,.08); --shadow-md: 0 16px 40px -18px rgba(11,18,32,.16); --shadow-lg: 0 28px 56px -22px rgba(11,18,32,.26); --shadow-xl: 0 40px 80px -28px rgba(11,18,32,.32); --radius: 16px;}
-*:is(#featured,#projects,#modal,#founder),:is(#featured,#projects,#modal,#founder) *{box-sizing: border-box;}
-:is(#featured,#projects,#modal,#founder) a{color: inherit;}
-:is(#featured,#projects,#modal,#founder) button,:is(#featured,#projects,#modal,#founder) input{font: inherit; color: inherit;}
-:is(#featured,#projects,#modal,#founder) h2,:is(#featured,#projects,#modal,#founder) h3{font-family: var(--display); margin: 0px; letter-spacing: -0.025em;}
-:is(#featured,#projects,#modal,#founder) .wrap{max-width: 1200px; margin: 0px auto; padding: 0px 24px;}
-:is(#featured,#projects,#modal,#founder) .btn{display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 26px; border-radius: 12px; border: 1.5px solid var(--ink); background: none; font-weight: 700; text-decoration: none; cursor: pointer; line-height: 1.2; letter-spacing: -0.01em; transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.25s, color 0.25s, border-color 0.25s, box-shadow 0.35s; will-change: transform; position: relative; overflow: hidden;}
-:is(#featured,#projects,#modal,#founder) .btn:hover{background: var(--ink); color: rgb(255, 255, 255); transform: translateY(-2px);}
-:is(#featured,#projects,#modal,#founder) .btn.primary{background: linear-gradient(135deg,var(--accent) 0%,#1A6CFF 45%,#4C90FF 100%); border-color: transparent; color: rgb(255, 255, 255); box-shadow: rgba(5, 91, 253, 0.55) 0px 10px 28px -8px;}
-:is(#featured,#projects,#modal,#founder) .btn.primary:hover{transform: translateY(-4px) scale(1.02); box-shadow: rgba(5, 91, 253, 0.7) 0px 18px 40px -10px; background: linear-gradient(135deg,#1A6CFF,var(--accent),#2E7BFF);}
-:is(#featured,#projects,#modal,#founder) .btn.primary::after{content: ""; position: absolute; top: 0px; left: -120%; width: 50%; height: 100%; background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.4), transparent); transform: skewX(-18deg); pointer-events: none;}
-:is(#featured,#projects,#modal,#founder) .btn.primary:hover::after{animation: 0.85s ease 0s 1 normal none running sheen;}
-section.blk:is(#featured,#projects,#modal,#founder),:is(#featured,#projects,#modal,#founder) section.blk{padding: 110px 0px;}
-:is(#featured,#projects,#modal,#founder) .head{max-width: 720px; margin-bottom: 52px;}
-:is(#featured,#projects,#modal,#founder) .head h2{font-weight: 800; font-size: clamp(2.05rem, 4.3vw, 3.15rem); line-height: 1.06; margin-bottom: 16px; position: relative; padding-bottom: 20px; letter-spacing: -0.03em;}
-:is(#featured,#projects,#modal,#founder) .head h2::after{content: ""; position: absolute; left: 0px; bottom: 0px; width: 80px; height: 4px; border-radius: 2px; background: linear-gradient(90deg,var(--accent),var(--soft),var(--gold));}
-:is(#featured,#projects,#modal,#founder) .head.center h2::after{left: 50%; margin-left: -40px;}
-:is(#featured,#projects,#modal,#founder) .head p{margin: 0px; color: var(--muted); font-size: 1.12rem; line-height: 1.75;}
-:is(#featured,#projects,#modal,#founder) .center{text-align: center; margin-left: auto; margin-right: auto;}
-:is(#featured,#projects,#modal,#founder) .cards3{display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px;}
-:is(#featured,#projects,#modal,#founder) .tools{margin-bottom: 16px;}
-:is(#featured,#projects,#modal,#founder) .search input{width: 100%; max-width: 460px; padding: 13px 14px; border: 1.5px solid var(--ink); border-radius: 8px; background: rgb(255, 255, 255);}
-:is(#featured,#projects,#modal,#founder) .tabs{display: flex; gap: 2px; overflow-x: auto; background: rgb(220, 225, 238); padding: 8px 8px 0px; border-radius: 12px 12px 0px 0px; scrollbar-width: thin;}
-:is(#featured,#projects,#modal,#founder) .tab{flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-width: 3px 0px 0px; border-style: solid none none; border-color: transparent currentcolor currentcolor; border-image: none; border-radius: 6px 6px 0px 0px; background: none; color: var(--muted); cursor: pointer; font-weight: 500; white-space: nowrap;}
-:is(#featured,#projects,#modal,#founder) .tab:hover{background: rgba(255, 255, 255, 0.6); color: var(--ink);}
-:is(#featured,#projects,#modal,#founder) .tab[aria-selected="true"]{background: rgb(255, 255, 255); color: var(--ink); font-weight: 700; border-top-color: var(--accent);}
-:is(#featured,#projects,#modal,#founder) .cnt{font-size: 0.78rem; color: var(--muted);}
-:is(#featured,#projects,#modal,#founder) .panel{background: rgb(255, 255, 255); border-right-color: ; border-right-style: ; border-right-width: ; border-bottom-color: ; border-bottom-style: ; border-bottom-width: ; border-left-color: ; border-left-style: ; border-left-width: ; border-image-source: ; border-image-slice: ; border-image-width: ; border-image-outset: ; border-image-repeat: ; border-top: 0px; border-radius: 0px 0px 12px 12px; padding: 24px;}
-:is(#featured,#projects,#modal,#founder) .status{margin: 0px 0px 18px; color: var(--muted); font-size: 0.95rem;}
-:is(#featured,#projects,#modal,#founder) .grid{display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px;}
-:is(#featured,#projects,#modal,#founder) .card{text-align: left; display: flex; flex-direction: column; gap: 12px; background: rgb(255, 255, 255); border-top-color: ; border-top-style: ; border-top-width: ; border-right-color: ; border-right-style: ; border-right-width: ; border-bottom-color: ; border-bottom-style: ; border-bottom-width: ; border-image-source: ; border-image-slice: ; border-image-width: ; border-image-outset: ; border-image-repeat: ; border-left: 5px solid var(--c); border-radius: 14px; padding: 20px; cursor: pointer; min-height: 230px; animation-duration: 0.55s; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); animation-iteration-count: 1; animation-direction: normal; animation-fill-mode: both; animation-play-state: running; animation-name: pop; animation-timeline: auto; animation-range: normal; animation-delay: var(--i,0s); transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.25s, border-color 0.25s, box-shadow 0.35s; box-shadow: var(--shadow-sm);}
-:is(#featured,#projects,#modal,#founder) .card:hover{background: rgb(255, 255, 255); border-top-color: rgba(5, 91, 253, 0.25); border-right-color: rgba(5, 91, 253, 0.25); border-bottom-color: rgba(5, 91, 253, 0.25); border-left-color: var(--c); transform: translateY(-8px) scale(1.01); box-shadow: var(--shadow-lg);}
-:is(#featured,#projects,#modal,#founder) .meta{display: flex; justify-content: space-between; gap: 8px; font-size: 0.84rem; color: var(--muted);}
-:is(#featured,#projects,#modal,#founder) .card h3{font-size: 1.1rem; line-height: 1.25;}
-:is(#featured,#projects,#modal,#founder) .card p{margin: 0px; color: var(--muted); font-size: 0.92rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;}
-:is(#featured,#projects,#modal,#founder) .foot{margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px;}
-:is(#featured,#projects,#modal,#founder) .pill{padding: 2px 9px; border: 1px solid var(--line); border-radius: 4px; background: rgb(255, 255, 255); font-size: 0.8rem; color: var(--muted);}
-:is(#featured,#projects,#modal,#founder) .pager{display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--line);}
-:is(#featured,#projects,#modal,#founder) .pager .info{color: var(--muted); font-size: 0.92rem;}
-:is(#featured,#projects,#modal,#founder) .pages{display: flex; gap: 6px; flex-wrap: wrap;}
-:is(#featured,#projects,#modal,#founder) .pg{min-width: 42px; height: 42px; padding: 0px 12px; border: 1.5px solid var(--line); border-radius: 8px; background: rgb(255, 255, 255); cursor: pointer; transition: 0.2s;}
-:is(#featured,#projects,#modal,#founder) .pg:hover:not(:disabled){border-color: var(--ink); transform: translateY(-2px);}
-:is(#featured,#projects,#modal,#founder) .pg.on{background: var(--ink); border-color: var(--ink); color: rgb(255, 255, 255); font-weight: 700;}
-:is(#featured,#projects,#modal,#founder) .pg:disabled{opacity: 0.4; cursor: not-allowed;}
-:is(#featured,#projects,#modal,#founder) input{width: 100%; padding: 13px 14px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--paper); font-weight: 400; transition: 0.2s;}
-:is(#featured,#projects,#modal,#founder) input:focus{border-color: var(--accent); outline: none; background: rgb(255, 255, 255); box-shadow: 0 0 0 4px var(--accent-soft);}
-dialog:is(#featured,#projects,#modal,#founder),:is(#featured,#projects,#modal,#founder) dialog{border: 0px; padding: 0px; border-radius: 18px; width: min(760px, -28px + 100vw); max-height: calc(-36px + 100vh); background: rgb(255, 255, 255); color: var(--ink); box-shadow: rgba(10, 18, 40, 0.45) 0px 28px 80px; overflow: hidden;}
-dialog[open]:is(#featured,#projects,#modal,#founder),:is(#featured,#projects,#modal,#founder) dialog[open]{display: flex; flex-direction: column; animation: 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) 0s 1 normal none running dlg;}
-dialog:is(#featured,#projects,#modal,#founder)::backdrop,:is(#featured,#projects,#modal,#founder) dialog::backdrop{background: rgba(10, 18, 40, 0.65); backdrop-filter: blur(5px);}
-:is(#featured,#projects,#modal,#founder) .m-head{padding: 26px 26px 14px; border-top: 6px solid var(--c,var(--accent)); display: flex; justify-content: space-between; gap: 16px; background: linear-gradient(rgb(250, 251, 255), transparent);}
-:is(#featured,#projects,#modal,#founder) .m-head h2{font-size: 1.65rem; margin-top: 8px; line-height: 1.2;}
-:is(#featured,#projects,#modal,#founder) .m-badges{display: flex; gap: 8px; flex-wrap: wrap; font-size: 0.84rem; color: var(--muted);}
-:is(#featured,#projects,#modal,#founder) .m-badges span{padding: 4px 10px; border-radius: 99px; background: var(--paper); border: 1px solid var(--line); font-weight: 600;}
-:is(#featured,#projects,#modal,#founder) .m-badges .hot{background: linear-gradient(135deg,var(--gold),#9BD5FF); border-color: transparent; color: var(--navy); font-weight: 800;}
-:is(#featured,#projects,#modal,#founder) .x{flex: 0 0 auto; width: 44px; height: 44px; border-radius: 10px; border: 1.5px solid var(--line); background: rgb(255, 255, 255); cursor: pointer; font-size: 1.45rem; transition: 0.2s;}
-:is(#featured,#projects,#modal,#founder) .x:hover{background: var(--paper); border-color: var(--ink);}
-:is(#featured,#projects,#modal,#founder) .m-body{padding: 6px 26px 16px; overflow-y: auto;}
-:is(#featured,#projects,#modal,#founder) .m-body p{margin: 0px 0px 18px; line-height: 1.7; color: var(--muted);}
-:is(#featured,#projects,#modal,#founder) .m-body h4{margin: 0px 0px 10px; font: 700 1.02rem var(--display); color: var(--ink);}
-:is(#featured,#projects,#modal,#founder) .m-sec{margin-bottom: 22px;}
-:is(#featured,#projects,#modal,#founder) .chips{display: flex; flex-wrap: wrap; gap: 7px; margin: 0px; padding: 0px; list-style: none;}
-:is(#featured,#projects,#modal,#founder) .chips li{padding: 5px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); font-size: 0.88rem; font-weight: 500;}
-:is(#featured,#projects,#modal,#founder) .feat-grid{display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; margin: 0px; padding: 0px; list-style: none;}
-:is(#featured,#projects,#modal,#founder) .feat-grid li{position: relative; padding: 8px 10px 8px 28px; background: var(--paper); border-radius: 8px; border: 1px solid var(--line); font-size: 0.9rem; line-height: 1.4;}
-:is(#featured,#projects,#modal,#founder) .feat-grid li::before{content: "✓"; position: absolute; left: 10px; top: 8px; color: var(--ok); font-weight: 800;}
-:is(#featured,#projects,#modal,#founder) .arch{display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.9rem; color: var(--muted);}
-:is(#featured,#projects,#modal,#founder) .arch span{padding: 6px 12px; border-radius: 8px; background: var(--accent-soft); color: var(--accent-d); font-weight: 700; font-size: 0.84rem;}
-:is(#featured,#projects,#modal,#founder) .arch i{font-style: normal; opacity: 0.5;}
-:is(#featured,#projects,#modal,#founder) .incl{margin: 0px; padding: 0px; list-style: none; display: grid; gap: 8px;}
-:is(#featured,#projects,#modal,#founder) .incl li{padding: 10px 14px; border-radius: 8px; background: var(--paper); border: 1px solid var(--line); font-size: 0.92rem; display: flex; gap: 10px; align-items: flex-start;}
-:is(#featured,#projects,#modal,#founder) .incl li::before{content: "✓"; color: var(--ok); font-weight: 800; flex: 0 0 auto;}
-:is(#featured,#projects,#modal,#founder) .m-foot{display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-end; padding: 18px 26px 22px; border-top: 1px solid var(--line); background: var(--paper);}
-:is(#featured,#projects,#modal,#founder) .dot{width: 9px; height: 9px; border-radius: 50%; background: var(--c,var(--ink)); flex: 0 0 auto; display: inline-block;}
-:is(#featured,#projects,#modal,#founder) .meta .lg{display: inline-flex; align-items: center; gap: 7px;}
-:is(#featured,#projects,#modal,#founder) .card.featured{background: linear-gradient(145deg, rgb(255, 255, 255), rgb(244, 247, 255)); border-color: rgba(5, 91, 253, 0.25); box-shadow: rgba(5, 91, 253, 0.25) 0px 8px 24px -12px;}
-:is(#featured,#projects,#modal,#founder) .card.featured:hover{border-color: var(--accent); box-shadow: var(--shadow-md);}
-:is(#featured,#projects,#modal,#founder) .card .ribbon{align-self: flex-start; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.03em; padding: 3px 10px; border-radius: 99px; background: linear-gradient(135deg,var(--gold),#9BD5FF); color: var(--navy); margin-bottom: 2px;}
-@media (max-width: 620px){:is(#featured,#projects,#modal,#founder) .feat-grid{grid-template-columns: 1fr;}
+:is(#featured,#projects,#modal){--paper: #F4F7FD; --surface: #fff; --ink: #0A0F1C; --muted: #4F5B75; --line: #D0D7E8; --accent: #055BFD; --accent-d: #0343C4; --accent-soft: #E8ECFF; --soft: #7FB2FF; --navy: #070D1F; --navy-2: #111A36; --gold: #6EC1FF; --ok: #12A66A; --wa: #25D366; --display: "Bricolage Grotesque","Segoe UI",system-ui,sans-serif; --body: "DM Sans","Segoe UI",system-ui,sans-serif; --h: 72px; --shadow-sm: 0 4px 16px -6px rgba(11,18,32,.08); --shadow-md: 0 16px 40px -18px rgba(11,18,32,.16); --shadow-lg: 0 28px 56px -22px rgba(11,18,32,.26); --shadow-xl: 0 40px 80px -28px rgba(11,18,32,.32); --radius: 16px;}
+*:is(#featured,#projects,#modal),:is(#featured,#projects,#modal) *{box-sizing: border-box;}
+:is(#featured,#projects,#modal) a{color: inherit;}
+:is(#featured,#projects,#modal) button,:is(#featured,#projects,#modal) input{font: inherit; color: inherit;}
+:is(#featured,#projects,#modal) h2,:is(#featured,#projects,#modal) h3{font-family: var(--display); margin: 0px; letter-spacing: -0.025em;}
+:is(#featured,#projects,#modal) .wrap{max-width: 1200px; margin: 0px auto; padding: 0px 24px;}
+:is(#featured,#projects,#modal) .btn{display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 26px; border-radius: 12px; border: 1.5px solid var(--ink); background: none; font-weight: 700; text-decoration: none; cursor: pointer; line-height: 1.2; letter-spacing: -0.01em; transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.25s, color 0.25s, border-color 0.25s, box-shadow 0.35s; will-change: transform; position: relative; overflow: hidden;}
+:is(#featured,#projects,#modal) .btn:hover{background: var(--ink); color: rgb(255, 255, 255); transform: translateY(-2px);}
+:is(#featured,#projects,#modal) .btn.primary{background: linear-gradient(135deg,var(--accent) 0%,#1A6CFF 45%,#4C90FF 100%); border-color: transparent; color: rgb(255, 255, 255); box-shadow: rgba(5, 91, 253, 0.55) 0px 10px 28px -8px;}
+:is(#featured,#projects,#modal) .btn.primary:hover{transform: translateY(-4px) scale(1.02); box-shadow: rgba(5, 91, 253, 0.7) 0px 18px 40px -10px; background: linear-gradient(135deg,#1A6CFF,var(--accent),#2E7BFF);}
+:is(#featured,#projects,#modal) .btn.primary::after{content: ""; position: absolute; top: 0px; left: -120%; width: 50%; height: 100%; background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.4), transparent); transform: skewX(-18deg); pointer-events: none;}
+:is(#featured,#projects,#modal) .btn.primary:hover::after{animation: 0.85s ease 0s 1 normal none running sheen;}
+section.blk:is(#featured,#projects,#modal),:is(#featured,#projects,#modal) section.blk{padding: 110px 0px;}
+:is(#featured,#projects,#modal) .head{max-width: 720px; margin-bottom: 52px;}
+:is(#featured,#projects,#modal) .head h2{font-weight: 800; font-size: clamp(2.05rem, 4.3vw, 3.15rem); line-height: 1.06; margin-bottom: 16px; position: relative; padding-bottom: 20px; letter-spacing: -0.03em;}
+:is(#featured,#projects,#modal) .head h2::after{content: ""; position: absolute; left: 0px; bottom: 0px; width: 80px; height: 4px; border-radius: 2px; background: linear-gradient(90deg,var(--accent),var(--soft),var(--gold));}
+:is(#featured,#projects,#modal) .head.center h2::after{left: 50%; margin-left: -40px;}
+:is(#featured,#projects,#modal) .head p{margin: 0px; color: var(--muted); font-size: 1.12rem; line-height: 1.75;}
+:is(#featured,#projects,#modal) .center{text-align: center; margin-left: auto; margin-right: auto;}
+:is(#featured,#projects,#modal) .cards3{display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px;}
+:is(#featured,#projects,#modal) .tools{margin-bottom: 16px;}
+:is(#featured,#projects,#modal) .search input{width: 100%; max-width: 460px; padding: 13px 14px; border: 1.5px solid var(--ink); border-radius: 8px; background: rgb(255, 255, 255);}
+:is(#featured,#projects,#modal) .tabs{display: flex; gap: 2px; overflow-x: auto; background: rgb(220, 225, 238); padding: 8px 8px 0px; border-radius: 12px 12px 0px 0px; scrollbar-width: thin;}
+:is(#featured,#projects,#modal) .tab{flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-width: 3px 0px 0px; border-style: solid none none; border-color: transparent currentcolor currentcolor; border-image: none; border-radius: 6px 6px 0px 0px; background: none; color: var(--muted); cursor: pointer; font-weight: 500; white-space: nowrap;}
+:is(#featured,#projects,#modal) .tab:hover{background: rgba(255, 255, 255, 0.6); color: var(--ink);}
+:is(#featured,#projects,#modal) .tab[aria-selected="true"]{background: rgb(255, 255, 255); color: var(--ink); font-weight: 700; border-top-color: var(--accent);}
+:is(#featured,#projects,#modal) .cnt{font-size: 0.78rem; color: var(--muted);}
+:is(#featured,#projects,#modal) .panel{background: rgb(255, 255, 255); border-right-color: ; border-right-style: ; border-right-width: ; border-bottom-color: ; border-bottom-style: ; border-bottom-width: ; border-left-color: ; border-left-style: ; border-left-width: ; border-image-source: ; border-image-slice: ; border-image-width: ; border-image-outset: ; border-image-repeat: ; border-top: 0px; border-radius: 0px 0px 12px 12px; padding: 24px;}
+:is(#featured,#projects,#modal) .status{margin: 0px 0px 18px; color: var(--muted); font-size: 0.95rem;}
+:is(#featured,#projects,#modal) .grid{display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px;}
+:is(#featured,#projects,#modal) .card{text-align: left; display: flex; flex-direction: column; gap: 12px; background: rgb(255, 255, 255); border-top-color: ; border-top-style: ; border-top-width: ; border-right-color: ; border-right-style: ; border-right-width: ; border-bottom-color: ; border-bottom-style: ; border-bottom-width: ; border-image-source: ; border-image-slice: ; border-image-width: ; border-image-outset: ; border-image-repeat: ; border-left: 5px solid var(--c); border-radius: 14px; padding: 20px; cursor: pointer; min-height: 230px; animation-duration: 0.55s; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); animation-iteration-count: 1; animation-direction: normal; animation-fill-mode: both; animation-play-state: running; animation-name: pop; animation-timeline: auto; animation-range: normal; animation-delay: var(--i,0s); transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.25s, border-color 0.25s, box-shadow 0.35s; box-shadow: var(--shadow-sm);}
+:is(#featured,#projects,#modal) .card:hover{background: rgb(255, 255, 255); border-top-color: rgba(5, 91, 253, 0.25); border-right-color: rgba(5, 91, 253, 0.25); border-bottom-color: rgba(5, 91, 253, 0.25); border-left-color: var(--c); transform: translateY(-8px) scale(1.01); box-shadow: var(--shadow-lg);}
+:is(#featured,#projects,#modal) .meta{display: flex; justify-content: space-between; gap: 8px; font-size: 0.84rem; color: var(--muted);}
+:is(#featured,#projects,#modal) .card h3{font-size: 1.1rem; line-height: 1.25;}
+:is(#featured,#projects,#modal) .card p{margin: 0px; color: var(--muted); font-size: 0.92rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;}
+:is(#featured,#projects,#modal) .foot{margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px;}
+:is(#featured,#projects,#modal) .pill{padding: 2px 9px; border: 1px solid var(--line); border-radius: 4px; background: rgb(255, 255, 255); font-size: 0.8rem; color: var(--muted);}
+:is(#featured,#projects,#modal) .pager{display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--line);}
+:is(#featured,#projects,#modal) .pager .info{color: var(--muted); font-size: 0.92rem;}
+:is(#featured,#projects,#modal) .pages{display: flex; gap: 6px; flex-wrap: wrap;}
+:is(#featured,#projects,#modal) .pg{min-width: 42px; height: 42px; padding: 0px 12px; border: 1.5px solid var(--line); border-radius: 8px; background: rgb(255, 255, 255); cursor: pointer; transition: 0.2s;}
+:is(#featured,#projects,#modal) .pg:hover:not(:disabled){border-color: var(--ink); transform: translateY(-2px);}
+:is(#featured,#projects,#modal) .pg.on{background: var(--ink); border-color: var(--ink); color: rgb(255, 255, 255); font-weight: 700;}
+:is(#featured,#projects,#modal) .pg:disabled{opacity: 0.4; cursor: not-allowed;}
+:is(#featured,#projects,#modal) input{width: 100%; padding: 13px 14px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--paper); font-weight: 400; transition: 0.2s;}
+:is(#featured,#projects,#modal) input:focus{border-color: var(--accent); outline: none; background: rgb(255, 255, 255); box-shadow: 0 0 0 4px var(--accent-soft);}
+dialog:is(#featured,#projects,#modal),:is(#featured,#projects,#modal) dialog{border: 0px; padding: 0px; border-radius: 18px; width: min(760px, -28px + 100vw); max-height: calc(-36px + 100vh); background: rgb(255, 255, 255); color: var(--ink); box-shadow: rgba(10, 18, 40, 0.45) 0px 28px 80px; overflow: hidden;}
+dialog[open]:is(#featured,#projects,#modal),:is(#featured,#projects,#modal) dialog[open]{display: flex; flex-direction: column; animation: 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) 0s 1 normal none running dlg;}
+dialog:is(#featured,#projects,#modal)::backdrop,:is(#featured,#projects,#modal) dialog::backdrop{background: rgba(10, 18, 40, 0.65); backdrop-filter: blur(5px);}
+:is(#featured,#projects,#modal) .m-head{padding: 26px 26px 14px; border-top: 6px solid var(--c,var(--accent)); display: flex; justify-content: space-between; gap: 16px; background: linear-gradient(rgb(250, 251, 255), transparent);}
+:is(#featured,#projects,#modal) .m-head h2{font-size: 1.65rem; margin-top: 8px; line-height: 1.2;}
+:is(#featured,#projects,#modal) .m-badges{display: flex; gap: 8px; flex-wrap: wrap; font-size: 0.84rem; color: var(--muted);}
+:is(#featured,#projects,#modal) .m-badges span{padding: 4px 10px; border-radius: 99px; background: var(--paper); border: 1px solid var(--line); font-weight: 600;}
+:is(#featured,#projects,#modal) .m-badges .hot{background: linear-gradient(135deg,var(--gold),#9BD5FF); border-color: transparent; color: var(--navy); font-weight: 800;}
+:is(#featured,#projects,#modal) .x{flex: 0 0 auto; width: 44px; height: 44px; border-radius: 10px; border: 1.5px solid var(--line); background: rgb(255, 255, 255); cursor: pointer; font-size: 1.45rem; transition: 0.2s;}
+:is(#featured,#projects,#modal) .x:hover{background: var(--paper); border-color: var(--ink);}
+:is(#featured,#projects,#modal) .m-body{padding: 6px 26px 16px; overflow-y: auto;}
+:is(#featured,#projects,#modal) .m-body p{margin: 0px 0px 18px; line-height: 1.7; color: var(--muted);}
+:is(#featured,#projects,#modal) .m-body h4{margin: 0px 0px 10px; font: 700 1.02rem var(--display); color: var(--ink);}
+:is(#featured,#projects,#modal) .m-sec{margin-bottom: 22px;}
+:is(#featured,#projects,#modal) .chips{display: flex; flex-wrap: wrap; gap: 7px; margin: 0px; padding: 0px; list-style: none;}
+:is(#featured,#projects,#modal) .chips li{padding: 5px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); font-size: 0.88rem; font-weight: 500;}
+:is(#featured,#projects,#modal) .feat-grid{display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; margin: 0px; padding: 0px; list-style: none;}
+:is(#featured,#projects,#modal) .feat-grid li{position: relative; padding: 8px 10px 8px 28px; background: var(--paper); border-radius: 8px; border: 1px solid var(--line); font-size: 0.9rem; line-height: 1.4;}
+:is(#featured,#projects,#modal) .feat-grid li::before{content: "✓"; position: absolute; left: 10px; top: 8px; color: var(--ok); font-weight: 800;}
+:is(#featured,#projects,#modal) .arch{display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.9rem; color: var(--muted);}
+:is(#featured,#projects,#modal) .arch span{padding: 6px 12px; border-radius: 8px; background: var(--accent-soft); color: var(--accent-d); font-weight: 700; font-size: 0.84rem;}
+:is(#featured,#projects,#modal) .arch i{font-style: normal; opacity: 0.5;}
+:is(#featured,#projects,#modal) .incl{margin: 0px; padding: 0px; list-style: none; display: grid; gap: 8px;}
+:is(#featured,#projects,#modal) .incl li{padding: 10px 14px; border-radius: 8px; background: var(--paper); border: 1px solid var(--line); font-size: 0.92rem; display: flex; gap: 10px; align-items: flex-start;}
+:is(#featured,#projects,#modal) .incl li::before{content: "✓"; color: var(--ok); font-weight: 800; flex: 0 0 auto;}
+:is(#featured,#projects,#modal) .m-foot{display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-end; padding: 18px 26px 22px; border-top: 1px solid var(--line); background: var(--paper);}
+:is(#featured,#projects,#modal) .dot{width: 9px; height: 9px; border-radius: 50%; background: var(--c,var(--ink)); flex: 0 0 auto; display: inline-block;}
+:is(#featured,#projects,#modal) .meta .lg{display: inline-flex; align-items: center; gap: 7px;}
+:is(#featured,#projects,#modal) .card.featured{background: linear-gradient(145deg, rgb(255, 255, 255), rgb(244, 247, 255)); border-color: rgba(5, 91, 253, 0.25); box-shadow: rgba(5, 91, 253, 0.25) 0px 8px 24px -12px;}
+:is(#featured,#projects,#modal) .card.featured:hover{border-color: var(--accent); box-shadow: var(--shadow-md);}
+:is(#featured,#projects,#modal) .card .ribbon{align-self: flex-start; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.03em; padding: 3px 10px; border-radius: 99px; background: linear-gradient(135deg,var(--gold),#9BD5FF); color: var(--navy); margin-bottom: 2px;}
+@media (max-width: 620px){:is(#featured,#projects,#modal) .feat-grid{grid-template-columns: 1fr;}
 }
-.feat-sec:is(#featured,#projects,#modal,#founder),:is(#featured,#projects,#modal,#founder) .feat-sec{background: linear-gradient(rgb(10, 18, 40) 0%, rgb(14, 24, 52) 100%); color: rgb(232, 236, 250); position: relative; overflow: hidden;}
-.feat-sec:is(#featured,#projects,#modal,#founder)::before,:is(#featured,#projects,#modal,#founder) .feat-sec::before{content: ""; position: absolute; top: -100px; left: 10%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(5, 91, 253, 0.25), transparent 70%); pointer-events: none;}
-:is(#featured,#projects,#modal,#founder) .feat-sec .head p{color: rgb(168, 180, 216);}
-:is(#featured,#projects,#modal,#founder) .feat-sec .head h2::after{background: linear-gradient(90deg,var(--gold),var(--soft));}
-:is(#featured,#projects,#modal,#founder) .feat-grid-cards{display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;}
-:is(#featured,#projects,#modal,#founder) .feat-card{text-align: left; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 16px; padding: 24px 22px; cursor: pointer; display: flex; flex-direction: column; gap: 12px; transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s, border-color 0.3s, background 0.3s; animation-duration: 0.5s; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); animation-iteration-count: 1; animation-direction: normal; animation-fill-mode: both; animation-play-state: running; animation-name: pop; animation-timeline: auto; animation-range: normal; animation-delay: var(--i,0s); position: relative; overflow: hidden;}
-:is(#featured,#projects,#modal,#founder) .feat-card::before{content: ""; position: absolute; inset: 0px; background: radial-gradient(200px circle at var(--mx,50%) var(--my,50%),rgba(127,178,255,.15),transparent 60%); opacity: 0; transition: opacity 0.3s; pointer-events: none;}
-:is(#featured,#projects,#modal,#founder) .feat-card:hover{transform: translateY(-8px); border-color: rgba(127, 178, 255, 0.4); background: rgba(255, 255, 255, 0.08); box-shadow: rgba(0, 0, 0, 0.5) 0px 24px 48px -20px;}
-:is(#featured,#projects,#modal,#founder) .feat-card:hover::before{opacity: 1;}
-:is(#featured,#projects,#modal,#founder) .feat-card .fc-top{display: flex; justify-content: space-between; align-items: center; gap: 10px;}
-:is(#featured,#projects,#modal,#founder) .feat-card .fc-badge{font-size: 0.72rem; font-weight: 800; padding: 4px 10px; border-radius: 99px; background: linear-gradient(135deg,var(--gold),#9BD5FF); color: var(--navy);}
-:is(#featured,#projects,#modal,#founder) .feat-card .fc-lang{font-size: 0.82rem; color: rgb(154, 168, 212);}
-:is(#featured,#projects,#modal,#founder) .feat-card h3{font-size: 1.15rem; color: rgb(255, 255, 255); line-height: 1.3; margin: 0px;}
-:is(#featured,#projects,#modal,#founder) .feat-card p{margin: 0px; color: rgb(168, 180, 216); font-size: 0.92rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.55;}
-:is(#featured,#projects,#modal,#founder) .feat-card .fc-stack{display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto;}
-:is(#featured,#projects,#modal,#founder) .feat-card .fc-stack span{padding: 3px 9px; border-radius: 6px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 0.78rem; color: rgb(197, 208, 240);}
-:is(#featured,#projects,#modal,#founder) .feat-card .fc-cta{margin-top: 4px; font-size: 0.88rem; font-weight: 700; color: var(--gold); display: inline-flex; align-items: center; gap: 6px;}
-:is(#featured,#projects,#modal,#founder) .feat-card:hover .fc-cta{gap: 10px;}
-:is(#featured,#projects,#modal,#founder) .m-overview{background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 20px; font-size: 0.95rem; line-height: 1.65; color: var(--muted);}
-:is(#featured,#projects,#modal,#founder) .m-overview strong{color: var(--ink);}
-@media (max-width: 980px){:is(#featured,#projects,#modal,#founder) .feat-grid-cards{grid-template-columns: repeat(2, 1fr);}
+.feat-sec:is(#featured,#projects,#modal),:is(#featured,#projects,#modal) .feat-sec{background: linear-gradient(rgb(10, 18, 40) 0%, rgb(14, 24, 52) 100%); color: rgb(232, 236, 250); position: relative; overflow: hidden;}
+.feat-sec:is(#featured,#projects,#modal)::before,:is(#featured,#projects,#modal) .feat-sec::before{content: ""; position: absolute; top: -100px; left: 10%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(5, 91, 253, 0.25), transparent 70%); pointer-events: none;}
+:is(#featured,#projects,#modal) .feat-sec .head p{color: rgb(168, 180, 216);}
+:is(#featured,#projects,#modal) .feat-sec .head h2::after{background: linear-gradient(90deg,var(--gold),var(--soft));}
+:is(#featured,#projects,#modal) .feat-grid-cards{display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;}
+:is(#featured,#projects,#modal) .feat-card{text-align: left; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 16px; padding: 24px 22px; cursor: pointer; display: flex; flex-direction: column; gap: 12px; transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s, border-color 0.3s, background 0.3s; animation-duration: 0.5s; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); animation-iteration-count: 1; animation-direction: normal; animation-fill-mode: both; animation-play-state: running; animation-name: pop; animation-timeline: auto; animation-range: normal; animation-delay: var(--i,0s); position: relative; overflow: hidden;}
+:is(#featured,#projects,#modal) .feat-card::before{content: ""; position: absolute; inset: 0px; background: radial-gradient(200px circle at var(--mx,50%) var(--my,50%),rgba(127,178,255,.15),transparent 60%); opacity: 0; transition: opacity 0.3s; pointer-events: none;}
+:is(#featured,#projects,#modal) .feat-card:hover{transform: translateY(-8px); border-color: rgba(127, 178, 255, 0.4); background: rgba(255, 255, 255, 0.08); box-shadow: rgba(0, 0, 0, 0.5) 0px 24px 48px -20px;}
+:is(#featured,#projects,#modal) .feat-card:hover::before{opacity: 1;}
+:is(#featured,#projects,#modal) .feat-card .fc-top{display: flex; justify-content: space-between; align-items: center; gap: 10px;}
+:is(#featured,#projects,#modal) .feat-card .fc-badge{font-size: 0.72rem; font-weight: 800; padding: 4px 10px; border-radius: 99px; background: linear-gradient(135deg,var(--gold),#9BD5FF); color: var(--navy);}
+:is(#featured,#projects,#modal) .feat-card .fc-lang{font-size: 0.82rem; color: rgb(154, 168, 212);}
+:is(#featured,#projects,#modal) .feat-card h3{font-size: 1.15rem; color: rgb(255, 255, 255); line-height: 1.3; margin: 0px;}
+:is(#featured,#projects,#modal) .feat-card p{margin: 0px; color: rgb(168, 180, 216); font-size: 0.92rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.55;}
+:is(#featured,#projects,#modal) .feat-card .fc-stack{display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto;}
+:is(#featured,#projects,#modal) .feat-card .fc-stack span{padding: 3px 9px; border-radius: 6px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.1); font-size: 0.78rem; color: rgb(197, 208, 240);}
+:is(#featured,#projects,#modal) .feat-card .fc-cta{margin-top: 4px; font-size: 0.88rem; font-weight: 700; color: var(--gold); display: inline-flex; align-items: center; gap: 6px;}
+:is(#featured,#projects,#modal) .feat-card:hover .fc-cta{gap: 10px;}
+:is(#featured,#projects,#modal) .m-overview{background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 20px; font-size: 0.95rem; line-height: 1.65; color: var(--muted);}
+:is(#featured,#projects,#modal) .m-overview strong{color: var(--ink);}
+@media (max-width: 980px){:is(#featured,#projects,#modal) .feat-grid-cards{grid-template-columns: repeat(2, 1fr);}
 }
-@media (max-width: 620px){:is(#featured,#projects,#modal,#founder) .feat-grid-cards{grid-template-columns: 1fr;}
+@media (max-width: 620px){:is(#featured,#projects,#modal) .feat-grid-cards{grid-template-columns: 1fr;}
 }
-:is(#featured,#projects,#modal,#founder) .rv{opacity: 0; transform: translateY(36px) scale(0.98); transition-behavior: normal, normal; transition-duration: 0.9s, 0.9s; transition-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1); transition-property: opacity, transform; transition-delay: var(--d,0s);}
-@media (max-width: 980px){:is(#featured,#projects,#modal,#founder) .cards3{grid-template-columns: repeat(2, 1fr);}
+:is(#featured,#projects,#modal) .rv{opacity: 0; transform: translateY(36px) scale(0.98); transition-behavior: normal, normal; transition-duration: 0.9s, 0.9s; transition-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1); transition-property: opacity, transform; transition-delay: var(--d,0s);}
+@media (max-width: 980px){:is(#featured,#projects,#modal) .cards3{grid-template-columns: repeat(2, 1fr);}
 }
-@media (max-width: 620px){:is(#featured,#projects,#modal,#founder) .wrap{padding: 0px 16px;}
-section.blk:is(#featured,#projects,#modal,#founder),:is(#featured,#projects,#modal,#founder) section.blk{padding: 64px 0px;}
-:is(#featured,#projects,#modal,#founder) .cards3{grid-template-columns: 1fr;}
-:is(#featured,#projects,#modal,#founder) .panel{padding: 16px;}
+@media (max-width: 620px){:is(#featured,#projects,#modal) .wrap{padding: 0px 16px;}
+section.blk:is(#featured,#projects,#modal),:is(#featured,#projects,#modal) section.blk{padding: 64px 0px;}
+:is(#featured,#projects,#modal) .cards3{grid-template-columns: 1fr;}
+:is(#featured,#projects,#modal) .panel{padding: 16px;}
 }
-@media (prefers-reduced-motion: reduce){*:is(#featured,#projects,#modal,#founder),:is(#featured,#projects,#modal,#founder) *{animation: auto ease 0s 1 normal none running none !important; transition: none !important;}
-:is(#featured,#projects,#modal,#founder) .rv{opacity: 1; transform: none;}
+@media (prefers-reduced-motion: reduce){*:is(#featured,#projects,#modal),:is(#featured,#projects,#modal) *{animation: auto ease 0s 1 normal none running none !important; transition: none !important;}
+:is(#featured,#projects,#modal) .rv{opacity: 1; transform: none;}
 }
-:is(#featured,#projects,#modal,#founder) .head h2{position: relative; padding-bottom: 16px;}
-:is(#featured,#projects,#modal,#founder) .head h2::after{content: ""; position: absolute; left: 0px; bottom: 0px; width: 64px; height: 4px; border-radius: 2px; background: linear-gradient(90deg,var(--accent),var(--gold));}
-:is(#featured,#projects,#modal,#founder) .head.center h2::after{left: 50%; margin-left: -32px;}
-:is(#featured,#projects,#modal,#founder) .feat-card,:is(#featured,#projects,#modal,#founder) .card{will-change: transform;}
-:is(#featured,#projects,#modal,#founder){--glow-blue: 0 0 40px rgba(5,91,253,.25); --glow-gold: 0 0 32px rgba(110,193,255,.3); --ease-out-expo: cubic-bezier(.16,1,.3,1); --ease-spring: cubic-bezier(.34,1.56,.64,1);}
-:is(#featured,#projects,#modal,#founder) .btn{transition: transform .4s var(--ease-out-expo),background .25s,color .25s,border-color .25s,box-shadow .4s;}
-:is(#featured,#projects,#modal,#founder) .btn.primary{background: linear-gradient(135deg, rgb(5, 91, 253) 0%, rgb(69, 96, 255) 40%, rgb(76, 144, 255) 100%); box-shadow: rgba(5, 91, 253, 0.55) 0px 12px 32px -8px, rgba(255, 255, 255, 0.2) 0px 1px 0px inset;}
-:is(#featured,#projects,#modal,#founder) .btn.primary:hover{transform: translateY(-4px) scale(1.03); box-shadow: rgba(5, 91, 253, 0.7) 0px 20px 48px -10px, rgba(255, 255, 255, 0.15) 0px 0px 0px 1px inset;}
-:is(#featured,#projects,#modal,#founder) .card{border-radius: 16px; transition: transform .4s var(--ease-out-expo),box-shadow .4s,border-color .3s,background .3s;}
-:is(#featured,#projects,#modal,#founder) .card:hover{transform: translateY(-10px) scale(1.015); box-shadow: rgba(11, 18, 32, 0.22) 0px 28px 56px -20px, rgba(5, 91, 253, 0.12) 0px 0px 0px 1px;}
-:is(#featured,#projects,#modal,#founder) .card.featured{background: linear-gradient(155deg, rgb(255, 255, 255) 0%, rgb(244, 247, 255) 50%, rgb(238, 242, 255) 100%); border-color: rgba(5, 91, 253, 0.28); box-shadow: rgba(5, 91, 253, 0.22) 0px 12px 32px -14px;}
-:is(#featured,#projects,#modal,#founder) .card .ribbon{box-shadow: rgba(110, 193, 255, 0.4) 0px 4px 12px -2px;}
-:is(#featured,#projects,#modal,#founder) .feat-card{border-radius: 18px; transition: transform .4s var(--ease-out-expo),box-shadow .4s,border-color .3s,background .3s;}
-:is(#featured,#projects,#modal,#founder) .feat-card:hover{transform: translateY(-12px); box-shadow: rgba(0, 0, 0, 0.55) 0px 32px 64px -20px, rgba(127, 178, 255, 0.35) 0px 0px 0px 1px;}
-:is(#featured,#projects,#modal,#founder) .feat-card .fc-badge{box-shadow: rgba(110, 193, 255, 0.45) 0px 4px 12px -2px;}
-:is(#featured,#projects,#modal,#founder) .feat-card .fc-cta{transition: gap 0.3s, color 0.3s;}
-:is(#featured,#projects,#modal,#founder) .feat-card:hover .fc-cta{color: rgb(155, 213, 255);}
-:is(#featured,#projects,#modal,#founder) input:focus{border-color: var(--accent); box-shadow: rgba(5, 91, 253, 0.14) 0px 0px 0px 4px; transform: translateY(-1px);}
-dialog:is(#featured,#projects,#modal,#founder),:is(#featured,#projects,#modal,#founder) dialog{border-radius: 22px; box-shadow: rgba(10, 18, 40, 0.5) 0px 48px 96px -24px;}
-dialog[open]:is(#featured,#projects,#modal,#founder),:is(#featured,#projects,#modal,#founder) dialog[open]{animation: dlg .32s var(--ease-out-expo);}
-:is(#featured,#projects,#modal,#founder) .m-head{border-top-width: 5px;}
-:is(#featured,#projects,#modal,#founder) .rv{opacity: 0; transform: translateY(40px) scale(0.97); transition-property: ; transition-duration: ; transition-timing-function: ; transition-behavior: ; transition-delay: var(--d,0s);}
-:is(#featured,#projects,#modal,#founder) .tab{transition: background 0.25s, color 0.25s, border-color 0.25s, transform 0.25s;}
-:is(#featured,#projects,#modal,#founder) .tab:hover{transform: translateY(-1px);}
-:is(#featured,#projects,#modal,#founder) .tab[aria-selected="true"]{box-shadow: rgba(5, 91, 253, 0.15) 0px -2px 12px -4px;}
-@media (prefers-reduced-motion: reduce){:is(#featured,#projects,#modal,#founder) .card:hover,:is(#featured,#projects,#modal,#founder) .feat-card:hover{transform: none;}
+:is(#featured,#projects,#modal) .head h2{position: relative; padding-bottom: 16px;}
+:is(#featured,#projects,#modal) .head h2::after{content: ""; position: absolute; left: 0px; bottom: 0px; width: 64px; height: 4px; border-radius: 2px; background: linear-gradient(90deg,var(--accent),var(--gold));}
+:is(#featured,#projects,#modal) .head.center h2::after{left: 50%; margin-left: -32px;}
+:is(#featured,#projects,#modal) .feat-card,:is(#featured,#projects,#modal) .card{will-change: transform;}
+:is(#featured,#projects,#modal){--glow-blue: 0 0 40px rgba(5,91,253,.25); --glow-gold: 0 0 32px rgba(110,193,255,.3); --ease-out-expo: cubic-bezier(.16,1,.3,1); --ease-spring: cubic-bezier(.34,1.56,.64,1);}
+:is(#featured,#projects,#modal) .btn{transition: transform .4s var(--ease-out-expo),background .25s,color .25s,border-color .25s,box-shadow .4s;}
+:is(#featured,#projects,#modal) .btn.primary{background: linear-gradient(135deg, rgb(5, 91, 253) 0%, rgb(69, 96, 255) 40%, rgb(76, 144, 255) 100%); box-shadow: rgba(5, 91, 253, 0.55) 0px 12px 32px -8px, rgba(255, 255, 255, 0.2) 0px 1px 0px inset;}
+:is(#featured,#projects,#modal) .btn.primary:hover{transform: translateY(-4px) scale(1.03); box-shadow: rgba(5, 91, 253, 0.7) 0px 20px 48px -10px, rgba(255, 255, 255, 0.15) 0px 0px 0px 1px inset;}
+:is(#featured,#projects,#modal) .card{border-radius: 16px; transition: transform .4s var(--ease-out-expo),box-shadow .4s,border-color .3s,background .3s;}
+:is(#featured,#projects,#modal) .card:hover{transform: translateY(-10px) scale(1.015); box-shadow: rgba(11, 18, 32, 0.22) 0px 28px 56px -20px, rgba(5, 91, 253, 0.12) 0px 0px 0px 1px;}
+:is(#featured,#projects,#modal) .card.featured{background: linear-gradient(155deg, rgb(255, 255, 255) 0%, rgb(244, 247, 255) 50%, rgb(238, 242, 255) 100%); border-color: rgba(5, 91, 253, 0.28); box-shadow: rgba(5, 91, 253, 0.22) 0px 12px 32px -14px;}
+:is(#featured,#projects,#modal) .card .ribbon{box-shadow: rgba(110, 193, 255, 0.4) 0px 4px 12px -2px;}
+:is(#featured,#projects,#modal) .feat-card{border-radius: 18px; transition: transform .4s var(--ease-out-expo),box-shadow .4s,border-color .3s,background .3s;}
+:is(#featured,#projects,#modal) .feat-card:hover{transform: translateY(-12px); box-shadow: rgba(0, 0, 0, 0.55) 0px 32px 64px -20px, rgba(127, 178, 255, 0.35) 0px 0px 0px 1px;}
+:is(#featured,#projects,#modal) .feat-card .fc-badge{box-shadow: rgba(110, 193, 255, 0.45) 0px 4px 12px -2px;}
+:is(#featured,#projects,#modal) .feat-card .fc-cta{transition: gap 0.3s, color 0.3s;}
+:is(#featured,#projects,#modal) .feat-card:hover .fc-cta{color: rgb(155, 213, 255);}
+:is(#featured,#projects,#modal) input:focus{border-color: var(--accent); box-shadow: rgba(5, 91, 253, 0.14) 0px 0px 0px 4px; transform: translateY(-1px);}
+dialog:is(#featured,#projects,#modal),:is(#featured,#projects,#modal) dialog{border-radius: 22px; box-shadow: rgba(10, 18, 40, 0.5) 0px 48px 96px -24px;}
+dialog[open]:is(#featured,#projects,#modal),:is(#featured,#projects,#modal) dialog[open]{animation: dlg .32s var(--ease-out-expo);}
+:is(#featured,#projects,#modal) .m-head{border-top-width: 5px;}
+:is(#featured,#projects,#modal) .rv{opacity: 0; transform: translateY(40px) scale(0.97); transition-property: ; transition-duration: ; transition-timing-function: ; transition-behavior: ; transition-delay: var(--d,0s);}
+:is(#featured,#projects,#modal) .tab{transition: background 0.25s, color 0.25s, border-color 0.25s, transform 0.25s;}
+:is(#featured,#projects,#modal) .tab:hover{transform: translateY(-1px);}
+:is(#featured,#projects,#modal) .tab[aria-selected="true"]{box-shadow: rgba(5, 91, 253, 0.15) 0px -2px 12px -4px;}
+@media (prefers-reduced-motion: reduce){:is(#featured,#projects,#modal) .card:hover,:is(#featured,#projects,#modal) .feat-card:hover{transform: none;}
 }
-main section.blk:is(#featured,#projects,#modal,#founder),:is(#featured,#projects,#modal,#founder) main section.blk{padding-top: clamp(64px, 8vw, 104px); padding-bottom: clamp(64px, 8vw, 104px);}
-:is(#featured,#projects,#modal,#founder) .head p{line-height: 1.7; max-width: 62ch; margin-left: auto; margin-right: auto;}
-:is(#featured,#projects,#modal,#founder) .feat-card{border-radius: 20px;}
-:is(#featured,#projects,#modal,#founder) .feat-card:hover{box-shadow: rgba(37, 99, 235, 0.45) 0px 22px 44px -24px;}
-:is(#featured,#projects,#modal,#founder) .w{display: inline-block; opacity: 0; translate: 0px 0.8em; rotate: 4deg; filter: blur(8px); transition-behavior: normal, normal, normal, normal; transition-duration: 0.6s, 0.8s, 0.8s, 0.6s; transition-timing-function: ease, cubic-bezier(0.2, 0.8, 0.2, 1), ease, ease; transition-property: opacity, translate, rotate, filter; transition-delay: calc(var(--n)*70ms);}
-:is(#featured,#projects,#modal,#founder) .fill span{opacity: 0.14; transition: opacity 0.3s;}
-:is(#featured,#projects,#modal,#founder) .ofd{display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 56px; align-items: start;}
-:is(#featured,#projects,#modal,#founder) .fd-side{position: sticky; top: calc(var(--h) + 32px); display: grid; gap: 10px; justify-items: start;}
-:is(#featured,#projects,#modal,#founder) .fd-av{width: 150px; height: 150px; border-radius: 40px; display: grid; place-items: center; font: 800 3rem var(--display); color: rgb(255, 255, 255); background: linear-gradient(135deg, rgb(29, 78, 216), rgb(11, 21, 48));}
-:is(#featured,#projects,#modal,#founder) .fd-item{min-height: 34vh; border-top: 1px solid var(--line); padding: 28px 0px;}
-:is(#featured,#projects,#modal,#founder) .fd-item p{font-size: clamp(1.3rem, 2.4vw, 1.9rem); line-height: 1.5;}
-@media (max-width: 980px){:is(#featured,#projects,#modal,#founder) .ofd{grid-template-columns: 1fr; gap: 32px;}
-:is(#featured,#projects,#modal,#founder) .fd-side{position: static;}
-:is(#featured,#projects,#modal,#founder) .fd-item{min-height: 0px;}
+main section.blk:is(#featured,#projects,#modal),:is(#featured,#projects,#modal) main section.blk{padding-top: clamp(64px, 8vw, 104px); padding-bottom: clamp(64px, 8vw, 104px);}
+:is(#featured,#projects,#modal) .head p{line-height: 1.7; max-width: 62ch; margin-left: auto; margin-right: auto;}
+:is(#featured,#projects,#modal) .feat-card{border-radius: 20px;}
+:is(#featured,#projects,#modal) .feat-card:hover{box-shadow: rgba(37, 99, 235, 0.45) 0px 22px 44px -24px;}
+:is(#featured,#projects,#modal) .w{display: inline-block; opacity: 0; translate: 0px 0.8em; rotate: 4deg; filter: blur(8px); transition-behavior: normal, normal, normal, normal; transition-duration: 0.6s, 0.8s, 0.8s, 0.6s; transition-timing-function: ease, cubic-bezier(0.2, 0.8, 0.2, 1), ease, ease; transition-property: opacity, translate, rotate, filter; transition-delay: calc(var(--n)*70ms);}
+:is(#featured,#projects,#modal) .fill span{opacity: 0.14; transition: opacity 0.3s;}
+:is(#featured,#projects,#modal) .ofd{display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 56px; align-items: start;}
+:is(#featured,#projects,#modal) .fd-side{position: sticky; top: calc(var(--h) + 32px); display: grid; gap: 10px; justify-items: start;}
+:is(#featured,#projects,#modal) .fd-av{width: 150px; height: 150px; border-radius: 40px; display: grid; place-items: center; font: 800 3rem var(--display); color: rgb(255, 255, 255); background: linear-gradient(135deg, rgb(29, 78, 216), rgb(11, 21, 48));}
+:is(#featured,#projects,#modal) .fd-item{min-height: 34vh; border-top: 1px solid var(--line); padding: 28px 0px;}
+:is(#featured,#projects,#modal) .fd-item p{font-size: clamp(1.3rem, 2.4vw, 1.9rem); line-height: 1.5;}
+@media (max-width: 980px){:is(#featured,#projects,#modal) .ofd{grid-template-columns: 1fr; gap: 32px;}
+:is(#featured,#projects,#modal) .fd-side{position: static;}
+:is(#featured,#projects,#modal) .fd-item{min-height: 0px;}
 }
-.blk:is(#featured,#projects,#modal,#founder),:is(#featured,#projects,#modal,#founder) .blk{padding-block: clamp(88px, 12vw, 160px);}
-:is(#featured,#projects,#modal,#founder) .head h2{letter-spacing: -0.035em;}
+.blk:is(#featured,#projects,#modal),:is(#featured,#projects,#modal) .blk{padding-block: clamp(88px, 12vw, 160px);}
+:is(#featured,#projects,#modal) .head h2{letter-spacing: -0.035em;}
 #founder .fd-av{width: 120px; height: 120px; border-radius: 50%;}
 #founder .fd-side strong{font: 600 1.6rem var(--display);}
 #founder .fd-item{min-height: 0px; padding: 36px 0px;}
-:is(#featured,#projects,#modal,#founder) .fd-two{margin-top: clamp(72px, 10vw, 128px);}
-:is(#featured,#projects,#modal,#founder) .kq{font: 600 clamp(1.7rem,3.4vw,2.8rem)/1.25 var(--display); margin: 0px 0px 28px;}
-:is(#featured,#projects,#modal,#founder) .ki{font-size: 1.1rem; line-height: 1.75; max-width: 62ch;}
-:is(#featured,#projects,#modal,#founder) .tl{list-style: none; margin: 48px 0px; padding: 0px 0px 0px 32px; position: relative;}
-:is(#featured,#projects,#modal,#founder) .tl::before{content: ""; position: absolute; left: 0px; top: 6px; bottom: 6px; width: 2px; background: rgb(29, 78, 216); transform-origin: center top; transform: scaleY(var(--p,1));}
-:is(#featured,#projects,#modal,#founder) .tl li{padding: 0px 0px 36px;}
-:is(#featured,#projects,#modal,#founder) .tl h4{margin: 0px 0px 6px; font: 600 1.2rem var(--display);}
-:is(#featured,#projects,#modal,#founder) .tl p{margin: 0px; line-height: 1.7; max-width: 60ch;}
-:is(#featured,#projects,#modal,#founder) .fd-ph{width: 100%; max-width: 300px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 150px 150px 20px 20px;}
-:is(#featured,#projects,#modal,#founder) .an-on .an{opacity: 0; translate: 0px 48px; transition: opacity 0.8s, translate 1s cubic-bezier(0.16, 1, 0.3, 1);}
-:is(#featured,#projects,#modal,#founder) h2,:is(#featured,#projects,#modal,#founder) h3{letter-spacing: -0.03em; text-wrap: balance;}
-:is(#featured,#projects,#modal,#founder) p{text-wrap: pretty;}
-:is(#featured,#projects,#modal,#founder) .btn{transition: translate 0.3s, box-shadow 0.3s; border-radius: 999px !important;}
-:is(#featured,#projects,#modal,#founder) .btn:hover{translate: 0px -3px; box-shadow: rgba(29, 78, 216, 0.28) 0px 14px 30px;}
-:is(#featured,#projects,#modal,#founder) main .head h2{font-size: clamp(2.2rem, 4.8vw, 3.8rem); line-height: 1.08;}
+:is(#featured,#projects,#modal) .fd-two{margin-top: clamp(72px, 10vw, 128px);}
+:is(#featured,#projects,#modal) .kq{font: 600 clamp(1.7rem,3.4vw,2.8rem)/1.25 var(--display); margin: 0px 0px 28px;}
+:is(#featured,#projects,#modal) .ki{font-size: 1.1rem; line-height: 1.75; max-width: 62ch;}
+:is(#featured,#projects,#modal) .tl{list-style: none; margin: 48px 0px; padding: 0px 0px 0px 32px; position: relative;}
+:is(#featured,#projects,#modal) .tl::before{content: ""; position: absolute; left: 0px; top: 6px; bottom: 6px; width: 2px; background: rgb(29, 78, 216); transform-origin: center top; transform: scaleY(var(--p,1));}
+:is(#featured,#projects,#modal) .tl li{padding: 0px 0px 36px;}
+:is(#featured,#projects,#modal) .tl h4{margin: 0px 0px 6px; font: 600 1.2rem var(--display);}
+:is(#featured,#projects,#modal) .tl p{margin: 0px; line-height: 1.7; max-width: 60ch;}
+:is(#featured,#projects,#modal) .fd-ph{width: 100%; max-width: 300px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 150px 150px 20px 20px;}
+:is(#featured,#projects,#modal) .an-on .an{opacity: 0; translate: 0px 48px; transition: opacity 0.8s, translate 1s cubic-bezier(0.16, 1, 0.3, 1);}
+:is(#featured,#projects,#modal) h2,:is(#featured,#projects,#modal) h3{letter-spacing: -0.03em; text-wrap: balance;}
+:is(#featured,#projects,#modal) p{text-wrap: pretty;}
+:is(#featured,#projects,#modal) .btn{transition: translate 0.3s, box-shadow 0.3s; border-radius: 999px !important;}
+:is(#featured,#projects,#modal) .btn:hover{translate: 0px -3px; box-shadow: rgba(29, 78, 216, 0.28) 0px 14px 30px;}
+:is(#featured,#projects,#modal) main .head h2{font-size: clamp(2.2rem, 4.8vw, 3.8rem); line-height: 1.08;}
 #projects .panel{border-radius: 20px;}
-:is(#featured,#projects,#modal,#founder) .head h2,:is(#featured,#projects,#modal,#founder) h3{text-wrap: balance;}
-:is(#featured,#projects,#modal,#founder) p{text-wrap: pretty;}
-:is(#featured,#projects,#modal,#founder) .btn{border-radius: 999px;}
+:is(#featured,#projects,#modal) .head h2,:is(#featured,#projects,#modal) h3{text-wrap: balance;}
+:is(#featured,#projects,#modal) p{text-wrap: pretty;}
+:is(#featured,#projects,#modal) .btn{border-radius: 999px;}
 @keyframes sheen { 
   100% { left: 140%; }
 }@keyframes dlg { 
@@ -686,16 +667,6 @@ a.wa::before,a.wa::after{border-color:#2fd673}#cbtn::after,a.wa::after{animation
 #cbtn .eye{animation:btBlink 4s infinite;transform-origin:center;transform-box:fill-box}
 @keyframes btBob{50%{translate:0 -8px}}@keyframes btRing{from{transform:scale(.9);opacity:.9}to{transform:scale(1.6);opacity:0}}@keyframes btBlink{0%,92%,100%{scale:1 1}96%{scale:1 .1}}
 /* team */
-#team{background:radial-gradient(circle at 15% 20%,#1a3a8f,transparent 45%),radial-gradient(circle at 85% 80%,#4a1f8f,transparent 45%),#060c20!important;color:#fff;padding:90px clamp(16px,6vw,90px)!important}
-#team h2{color:#fff!important}#team p{color:#c5d0f0!important}
-#team .tm-grid{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))!important;gap:30px;max-width:1140px;margin:40px auto 0;perspective:1200px}
-#team figure{position:relative;margin:0;padding:3px;border-radius:28px;overflow:hidden;isolation:isolate;aspect-ratio:4/5;transform:rotateX(var(--x,0deg)) rotateY(var(--y,0deg));transition:transform .2s,box-shadow .3s}
-#team figure::before{content:"";position:absolute;inset:-50%;z-index:-1;background:conic-gradient(#19c3ff,#0b5cff,#7b3cff,#ff4fa3,#19c3ff);animation:btSpin 6s linear infinite}
-#team figure:hover{box-shadow:0 30px 70px #0b5cff77}
-#team figure img{width:100%!important;height:100%!important;max-width:none;margin:0;object-fit:cover;object-position:top;border-radius:25px!important;background:#0a1530;transition:scale .6s}
-#team figure:hover img{scale:1.08}
-#team figcaption{position:absolute;left:14px;right:14px;bottom:14px;margin:0;padding:14px;border-radius:18px;background:#0a1530cc;backdrop-filter:blur(10px);text-align:center}
-#team figcaption b{display:block;font-size:18px}#team figcaption span{color:#8fc0ff!important}
 @keyframes btSpin{to{rotate:1turn}}
 /* marquee, text and scroll reveals */
 .bt-mq{overflow:hidden;background:linear-gradient(90deg,#0b5cff,#7b3cff);color:#fff;padding:18px 0;font-weight:800;font-size:clamp(22px,3.5vw,42px);white-space:nowrap}
@@ -801,7 +772,7 @@ footer .fc{grid-template-columns:1fr 1fr}footer .fc>div:first-child,footer .fc>d
     <a href="#home">Home</a><a href="#story">Basirat</a>
     <a href="#services">Services</a><a href="#founder">Founder</a>
     <a href="#team">Team</a>
-    <a href="#projects">Projects</a><a href="#faq">FAQ</a><a class="pill" href="#contact">Contact</a>
+    <a href="#featured">Work</a><a href="#faq">FAQ</a><a class="pill" href="#contact">Contact</a>
   </nav>
 </header>
 <main>
@@ -813,13 +784,12 @@ footer .fc{grid-template-columns:1fr 1fr}footer .fc>div:first-child,footer .fc>d
     <div class="btns"><a class="btn" href="#story">Explore Basirat</a><a class="btn white" href="#services">View Services</a></div>
     <div class="chips"><span>Guides with voice</span><span>Automates your work</span><span>Builds your web presence</span></div>
   </div>
-<div class="h3d"><i class="ring"></i><i class="ring r2"></i><span class="tag3 t1">Scene narration</span><span class="tag3 t2">Object detection</span><span class="tag3 t3">Face recognition</span><span class="tag3 t4">Emergency SOS</span><div class="h3d-box" id="h3d"><video autoplay muted loop playsinline poster="assets/demo.jpg" aria-label="Basirat 3D demo"><source src="assets/Basirat-3D-demo.mp4" type="video/mp4"><source src="assets/demo.mp4" type="video/mp4"></video></div></div>
 </section>
 <section id="story" style="--n:11">
   <div class="pin">
     <canvas id="cloud" aria-hidden="true"></canvas>
     <div class="caps"><article class="cap" data-k="dark" style="--c:#8fc0ff"><small>Imagine</small><h2>Close your eyes.</h2><p>Now walk across the room.</p></article><article class="cap" data-k="doubt" style="--c:#8fc0ff"><small>Indoors</small><h2>You know this room. Then one chair moves.</h2><p>Small things become big questions.</p></article><article class="cap" data-k="ask" style="--c:#8fc0ff"><small>Every day</small><h2>“Where is my cup?”<br>“Who just came in?”</h2><p>Asking for help again and again can cost a person their independence.</p></article><article class="cap" data-k="light" style="--c:#48c6d9"><small>بصیرت · insight</small><h2>This is Basirat.</h2><p>Insight you can hear. An Android phone’s camera and microphone, with no extra sensors.</p><button type="button" class="hear" data-say="This is Basirat. Double tap and tell me what you need.">&#9654; Hear Basirat</button><em class="said">Sample: “This is Basirat. Double tap and tell me what you need.”</em><button type="button" id="exp" class="hear solid">Experience it</button></article><article class="cap" data-k="mic" style="--c:#9d7bff"><small>Speak</small><h2>Just double-tap and say it.</h2><p>No menus to hunt for. No need to look at the screen.</p><button type="button" class="hear" data-say="I am listening. What do you need?">&#9654; Hear Basirat</button><em class="said">Sample: “I am listening. What do you need?”</em></article><article class="cap" data-k="see" style="--c:#2fc4d3"><small>See</small><h2>The room, described out loud.</h2><p>Short descriptions of what the camera sees.</p><button type="button" class="hear" data-say="A laptop on a table.">&#9654; Hear Basirat</button><em class="said">Sample: “A laptop on a table.”</em></article><article class="cap" data-k="find" style="--c:#3fd58a"><small>Find</small><h2>Your cup. That way.</h2><p>Direction and distance to the item you ask for.</p><button type="button" class="hear" data-say="Cup. Slightly to your right. About three steps.">&#9654; Hear Basirat</button><em class="said">Sample: “Cup. Slightly to your right. About three steps.”</em></article><article class="cap" data-k="face" style="--c:#ffa340"><small>Recognise</small><h2>A familiar face has a name again.</h2><p>Family and friends you have saved are announced.</p><button type="button" class="hear" data-say="I can see your friend.">&#9654; Hear Basirat</button><em class="said">Sample: “I can see your friend.”</em></article><article class="cap" data-k="sos" style="--c:#ff6472"><small>Safety</small><h2>You are not on your own.</h2><p>One command alerts your guardian, shares your location and places a call.</p><button type="button" class="hear" data-say="Calling your guardian and sharing your location.">&#9654; Hear Basirat</button><em class="said">Sample: “Calling your guardian and sharing your location.”</em></article><article class="cap" data-k="team" style="--c:#8fc0ff"><small>The people behind it</small><h2>Built by a team of three.</h2><p>Syeda Komal Naqvi, Muhammad Nauman Naeem and Muhammad Ahmer Roshan Mirza, at NUML, supervised by Mr. Zain ul Abideen.</p></article><article class="cap" data-k="next" style="--c:#ffffff"><small>What comes next</small><h2>Every blind person should be able to use it.</h2><p>We want to add more languages, better low-light use and support for low-end phones.</p><a class="btn" href="https://wa.me/923490019446?text=I%20would%20like%20to%20support%20Basirat">Support Basirat</a></article></div>
-    <div class="rig" aria-hidden="true"><div class="p3d" id="p3d"><i style="transform:translateZ(-2px)"></i><i style="transform:translateZ(-4px)"></i><i style="transform:translateZ(-6px)"></i><i style="transform:translateZ(-8px)"></i><i style="transform:translateZ(-10px)"></i><i style="transform:translateZ(-12px)"></i><i style="transform:translateZ(-14px)"></i><i style="transform:translateZ(-16px)"></i><i style="transform:translateZ(-18px)"></i><i style="transform:translateZ(-20px)"></i><div class="face"><div class="scr s-none" style="--f:#0b5cff"><img class="shot" src="assets/home.jpg" alt=""></div><div class="scr s-none" style="--f:#0b5cff"><img class="shot" src="assets/scene.jpg" alt=""></div><div class="scr s-none" style="--f:#0b5cff"><img class="shot" src="assets/voice.jpg" alt=""></div><div class="scr s-logo" style="--f:#0b5cff"><img class="shot" src="assets/home.jpg" alt=""><span class="pop ringy"><img src="assets/img-9220d0d7.png" alt=""></span></div><div class="scr s-mic" style="--f:#6a3ce6"><img class="shot" src="assets/voice.jpg" alt=""><div class="wave"><u style="animation-delay:-0ms"></u><u style="animation-delay:-137ms"></u><u style="animation-delay:-274ms"></u><u style="animation-delay:-411ms"></u><u style="animation-delay:-548ms"></u><u style="animation-delay:-685ms"></u><u style="animation-delay:-822ms"></u><u style="animation-delay:-59ms"></u><u style="animation-delay:-196ms"></u><u style="animation-delay:-333ms"></u><u style="animation-delay:-470ms"></u><u style="animation-delay:-607ms"></u><u style="animation-delay:-744ms"></u><u style="animation-delay:-881ms"></u><u style="animation-delay:-118ms"></u></div><span class="pop orb3"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><b>Listening</b></div><div class="scr s-see" style="--f:#08808d"><img class="shot" src="assets/scene.jpg" alt=""><div class="view"><div class="lap"></div><div class="plant"></div><div class="box b1"></div><div class="box b2"></div><div class="beam"></div></div><span class="pop bubble">“A laptop on a table”</span></div><div class="scr s-find" style="--f:#117a49"><img class="shot" src="assets/object.jpg" alt=""><div class="radar"><i></i><i></i><i></i></div><span class="pop arrow"><svg width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></span><b>Cup · to your right</b></div><div class="scr s-face" style="--f:#b35d08"><img class="shot" src="assets/face.jpg" alt=""><div class="id"><svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><div class="line"></div></div><span class="pop tick">&#10003;</span><b>Friend found</b></div><div class="scr s-sos" style="--f:#c9283a"><img class="shot" src="assets/sos.jpg" alt=""><div class="map"></div><span class="pop gps"></span><span class="pop orb3 call"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><b>Calling guardian</b></div><div class="scr s-logo" style="--f:#0b5cff"><img class="shot" src="assets/home.jpg" alt=""><span class="pop ringy"><img src="assets/img-9220d0d7.png" alt=""></span></div><div class="scr s-logo" style="--f:#0b5cff"><img class="shot" src="assets/home.jpg" alt=""><span class="pop ringy"><img src="assets/img-9220d0d7.png" alt=""></span></div></div></div></div>
+    <div class="rig" aria-hidden="true"><div class="p3d" id="p3d"><i style="transform:translateZ(-2px)"></i><i style="transform:translateZ(-4px)"></i><i style="transform:translateZ(-6px)"></i><i style="transform:translateZ(-8px)"></i><i style="transform:translateZ(-10px)"></i><i style="transform:translateZ(-12px)"></i><i style="transform:translateZ(-14px)"></i><i style="transform:translateZ(-16px)"></i><i style="transform:translateZ(-18px)"></i><i style="transform:translateZ(-20px)"></i><div class="face"><div class="scr s-none" style="--f:#0b5cff"></div><div class="scr s-none" style="--f:#0b5cff"></div><div class="scr s-none" style="--f:#0b5cff"></div><div class="scr s-logo" style="--f:#0b5cff"><span class="pop ringy"><img src="assets/logo-dark.png" alt=""></span></div><div class="scr s-mic" style="--f:#6a3ce6"><div class="wave"><u style="animation-delay:-0ms"></u><u style="animation-delay:-137ms"></u><u style="animation-delay:-274ms"></u><u style="animation-delay:-411ms"></u><u style="animation-delay:-548ms"></u><u style="animation-delay:-685ms"></u><u style="animation-delay:-822ms"></u><u style="animation-delay:-0ms"></u><u style="animation-delay:-137ms"></u><u style="animation-delay:-274ms"></u><u style="animation-delay:-411ms"></u><u style="animation-delay:-548ms"></u><u style="animation-delay:-685ms"></u><u style="animation-delay:-822ms"></u><u style="animation-delay:-0ms"></u></div><span class="pop orb3"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><b>Listening</b></div><div class="scr s-see" style="--f:#08808d"><div class="view"><div class="lap"></div><div class="plant"></div><div class="box b1"></div><div class="box b2"></div><div class="beam"></div></div><span class="pop bubble">“A laptop on a table”</span></div><div class="scr s-find" style="--f:#117a49"><div class="radar"><i></i><i></i><i></i></div><span class="pop arrow"><svg width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></span><b>Cup · to your right</b></div><div class="scr s-face" style="--f:#b35d08"><div class="id"><svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><div class="line"></div></div><span class="pop tick">&#10003;</span><b>Friend found</b></div><div class="scr s-sos" style="--f:#c9283a"><div class="map"></div><span class="pop gps"></span><span class="pop orb3 call"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><b>Calling guardian</b></div><div class="scr s-logo" style="--f:#0b5cff"><span class="pop ringy"><img src="assets/logo-dark.png" alt=""></span></div><div class="scr s-logo" style="--f:#0b5cff"><span class="pop ringy"><img src="assets/logo-dark.png" alt=""></span></div></div></div></div>
     <div class="bar"><span></span></div>
     <div class="hint">Scroll to continue</div>
   </div>
@@ -835,7 +805,7 @@ footer .fc{grid-template-columns:1fr 1fr}footer .fc>div:first-child,footer .fc>d
   </div>
 </section>
 <section class="vids" id="see"><div class="v-pin"><h2>See it working</h2><div class="v-stage"><figure><video muted loop autoplay playsinline preload="metadata" disablepictureinpicture disableremoteplayback poster="assets/demo.jpg" src="assets/demo.mp4"></video><figcaption>Real app demo</figcaption></figure><figure><video muted loop autoplay playsinline preload="metadata" disablepictureinpicture disableremoteplayback poster="assets/promo.jpg" src="assets/promo.mp4"></video><figcaption>Product overview</figcaption></figure><figure><video muted loop autoplay playsinline preload="metadata" disablepictureinpicture disableremoteplayback poster="assets/story.jpg" src="assets/story.mp4"></video><figcaption>Concept film (AI-generated)</figcaption></figure></div><div class="v-dots" aria-hidden="true"><i></i><i></i><i></i></div></div></section>
-<section class="sy" id="why" data-s="0" style="--n:4"><div class="sy-pin"><h2>Why Basirat was needed</h2><p class="sy-lead">Indoor independence should not depend on expensive hardware.</p><div class="sy-grid"><div class="sy-text"><div class="sy-s"><small>1 of 4</small><h3>Costly equipment</h3><p>Many solutions need sensors or wearables that are impractical for everyday indoor use.</p></div><div class="sy-s"><small>2 of 4</small><h3>One job at a time</h3><p>Most tools do a single simple task, such as basic object recognition.</p></div><div class="sy-s"><small>3 of 4</small><h3>Limited understanding</h3><p>Many apps lack rich scene description or consistent real-time audio feedback.</p></div><div class="sy-s"><small>4 of 4</small><h3>Our answer</h3><p>An Android phone’s camera and microphone, with no extra sensors.</p></div></div><div class="sy-stage" aria-hidden="true"><div class="world"><i class="sy-orb"></i><i class="sy-orb o2"></i><div class="cube c1"><b></b><b></b><b></b><b></b><b></b><b>Sensors</b></div><div class="cube c2"><b></b><b></b><b></b><b></b><b></b><b>Wearable</b></div><div class="cube c3"><b></b><b></b><b></b><b></b><b></b><b>Cost</b></div><div class="cube c4"><b></b><b></b><b></b><b></b><b></b><b>One task</b></div><div class="ph3"><img src="assets/home.jpg" alt=""></div></div></div></div><div class="sy-bar"><i></i></div></div></section>
+<section id="why"><div class="wrap"><h2>Why Basirat was needed</h2><p class="lead">Indoor independence should not depend on expensive hardware.</p><div class="why-grid"><article><h3>Costly equipment</h3><p>Many solutions need sensors or wearables that are impractical for everyday indoor use.</p></article><article><h3>One job at a time</h3><p>Most tools do a single simple task, such as basic object recognition.</p></article><article><h3>Limited understanding</h3><p>Many apps lack rich scene description or consistent real-time audio feedback.</p></article><article><h3>Our answer</h3><p>An Android phone’s camera and microphone, with no extra sensors.</p></article></div></div></section>
 <section class="sy" id="how" data-s="0" style="--n:5"><div class="sy-pin"><h2>How Basirat works</h2><div class="sy-grid"><div class="sy-text"><div class="sy-s"><small>1 of 5</small><h3>Speak</h3><p>Double-tap and say what you need.</p></div><div class="sy-s"><small>2 of 5</small><h3>See</h3><p>The phone camera captures your surroundings.</p></div><div class="sy-s"><small>3 of 5</small><h3>Understand</h3><p>AI detects objects and estimates how to reach them.</p></div><div class="sy-s"><small>4 of 5</small><h3>Hear</h3><p>Results are spoken aloud, including the names of saved people.</p></div><div class="sy-s"><small>5 of 5</small><h3>Get help</h3><p>In an emergency, your guardian receives your location and a call.</p></div></div><div class="sy-stage" aria-hidden="true"><i class="wave"></i><i class="wave w2"></i><i class="wave w3"></i><div class="ring3"><div class="ph3" style="--k:0"><img src="assets/voice.jpg" alt=""></div><div class="ph3" style="--k:1"><img src="assets/scene.jpg" alt=""></div><div class="ph3" style="--k:2"><img src="assets/object.jpg" alt=""></div><div class="ph3" style="--k:3"><img src="assets/face.jpg" alt=""></div><div class="ph3" style="--k:4"><img src="assets/sos.jpg" alt=""></div></div></div></div><div class="sy-bar"><i></i></div></div></section>
 <div class="bt-mq " aria-hidden="true"><div>AI agents ✦ Automation ✦ Websites ✦ Mobile apps ✦ AI agents ✦ Automation ✦ Websites ✦ Mobile apps ✦ AI agents ✦ Automation ✦ Websites ✦ Mobile apps ✦ AI agents ✦ Automation ✦ Websites ✦ Mobile apps ✦ AI agents ✦ Automation ✦ Websites ✦ Mobile apps ✦ AI agents ✦ Automation ✦ Websites ✦ Mobile apps ✦ </div></div>
 <section id="services">
@@ -917,39 +887,27 @@ footer .fc{grid-template-columns:1fr 1fr}footer .fc>div:first-child,footer .fc>d
 <div class="ig"><div class="ig-pin"><div class="ig-head"><h2>Basira means insight.</h2><p>We look closely at a real problem, then build what solves it. Scroll, or tap a circle.</p></div>
 <div class="ig-body"><div class="ig-wheel"><span class="ig-orbit"></span><span class="ig-ray"><b></b></span><div class="ig-eye"><svg viewBox="0 0 100 60" aria-hidden="true"><path d="M3 30Q50-22 97 30Q50 82 3 30Z" fill="#fff" stroke="#0a1530" stroke-width="4"/><g class="ig-iris"><circle cx="50" cy="30" r="17" fill="currentColor"/><circle cx="50" cy="30" r="7" fill="#0a1530"/><circle cx="56" cy="24" r="4" fill="#fff"/></g></svg><strong>BasiraTech</strong></div><button type="button" class="ig-n" style="--c:#6a3ce6;left:50.0%;top:11.0%"><i>&#128172;</i><span>AI agents</span></button><button type="button" class="ig-n" style="--c:#08808d;left:83.8%;top:30.5%"><i>&#9881;&#65039;</i><span>Automations</span></button><button type="button" class="ig-n" style="--c:#0b5cff;left:83.8%;top:69.5%"><i>&#128421;&#65039;</i><span>Websites</span></button><button type="button" class="ig-n" style="--c:#b35d08;left:50.0%;top:89.0%"><i>&#128241;</i><span>Apps</span></button><button type="button" class="ig-n" style="--c:#117a49;left:16.2%;top:69.5%"><i>&#128269;</i><span>SEO &middot; AEO &middot; GEO</span></button><button type="button" class="ig-n" style="--c:#c9283a;left:16.2%;top:30.5%"><i>&#128065;&#65039;</i><span>Basirat</span></button></div>
 <div class="ig-panel"><div class="ig-c" style="--c:#6a3ce6"><h3>AI agents</h3><ol><li><small>The problem</small>Messages wait for a reply.</li><li><small>What we build</small>An AI assistant that answers and books.</li><li><small>What changes</small>Customers hear back, day or night.</li></ol></div><div class="ig-c" style="--c:#08808d"><h3>Automations</h3><ol><li><small>The problem</small>The same details get typed again and again.</li><li><small>What we build</small>Tools that pass the work along by themselves.</li><li><small>What changes</small>Time goes back to real work.</li></ol></div><div class="ig-c" style="--c:#0b5cff"><h3>Websites</h3><ol><li><small>The problem</small>People cannot see what you offer.</li><li><small>What we build</small>A clear website or online store.</li><li><small>What changes</small>Customers can find and contact you.</li></ol></div><div class="ig-c" style="--c:#b35d08"><h3>Apps</h3><ol><li><small>The problem</small>A good idea is still on paper.</li><li><small>What we build</small>A mobile app made around its users.</li><li><small>What changes</small>Your service fits in their pocket.</li></ol></div><div class="ig-c" style="--c:#117a49"><h3>SEO &middot; AEO &middot; GEO</h3><ol><li><small>The problem</small>Your business is hard to find online.</li><li><small>What we build</small>Content that search and AI tools understand.</li><li><small>What changes</small>More chances to be found.</li></ol></div><div class="ig-c" style="--c:#c9283a"><h3>Basirat</h3><ol><li><small>The problem</small>Finding a cup means asking for help.</li><li><small>What we build</small>A guide on an Android phone that you talk to.</li><li><small>What changes</small>More independence indoors.</li></ol></div></div></div></div></div>
-<section class="blk" id="pick"><div class="wrap"><div class="head center"><h2>What do you want to build?</h2></div><div class="pk-tabs an"><button type="button" data-v="Robotics project" data-d="Navigation, manipulation and decision-making for real-world environments." aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h12v10H6zM12 9V5M9 13h.1M15 13h.1M9 16h6M3 13v3M21 13v3"/></svg>A robot</button><button type="button" data-v="Agentic AI" data-d="Agents that plan and carry out multi-step tasks in your workflows." aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg>An AI agent</button><button type="button" data-v="Computer vision" data-d="Detection, segmentation and tracking for images and video." aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 100 6 3 3 0 000-6z"/></svg>Vision system</button><button type="button" data-v="LLM fine-tuning" data-d="A language model adapted to your domain." aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16M8 5v4M16 10v4M10 15v4"/></svg>A tuned model</button><button type="button" data-v="Simulation and data" data-d="Test in realistic simulation and turn raw data into insight." aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg>Simulation and data</button></div><div class="pk-out an"><div class="pk-core" aria-hidden="true"><i></i><i></i><i></i><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9h12v10H6zM12 9V5M9 13h.1M15 13h.1M9 16h6M3 13v3M21 13v3"/></svg></span></div><p aria-live="polite">Navigation, manipulation and decision-making for real-world environments.</p><a class="btn primary" href="#contact">Discuss this project</a></div></div></section>
 <section class="blk" id="process"><div class="wrap"><div class="head center"><h2>From idea to working product</h2></div><p class="pr-sub">Four clear steps, and you see progress along the way.</p><ol class="pr"><li class="an"><h3>Discuss</h3><p>Tell us the problem and who it affects.</p></li><li class="an"><h3>Plan</h3><p>We agree on scope, approach and milestones.</p></li><li class="an"><h3>Build</h3><p>You see working progress and give feedback.</p></li><li class="an"><h3>Deliver</h3><p>We hand over, test with you and plan next steps.</p></li></ol></div></section>
 <section class="blk" id="testing"><div class="wrap"><div class="head center"><h2>Put to the test</h2></div><p class="lead an">The report sets out test cases for the app’s key tasks.</p><div class="abg"><article class="ab an"><h3>Object detection</h3><p>Finding a requested item and guiding the user to it.</p></article><article class="ab an"><h3>Face recognition</h3><p>Naming people already saved in the app.</p></article><article class="ab an"><h3>Voice commands</h3><p>Controlling the app by speech.</p></article><article class="ab an"><h3>Scene narration</h3><p>Describing the surroundings aloud.</p></article><article class="ab an"><h3>Location and calling</h3><p>Sending live location and calling the guardian.</p></article></div><p class="an sup">Developed at NUML, Islamabad, under the supervision of Mr. Zain ul Abideen.</p></div></section>
-<section class="blk" id="founder"><div class="wrap"><div class="head center"><h2>Meet the founder</h2></div></div><div class="wrap ofd"><div class="fd-side"><img decoding="async" loading="lazy" class="fd-ph an" src="assets/img-d2d207b3.jpg" alt="Syeda Komal Naqvi"><strong>Syeda Komal Naqvi</strong><span>Founder. Computer Science graduate, technology entrepreneur and AI educator.</span></div><div>
-<p class="fill kq">Technology is a platform for leadership, empowerment, innovation and meaningful change.</p>
-<p class="ki">Komal completed her Bachelor’s degree in Computer Science in 2026. Her work brings together AI, digital marketing, education and social impact, with a strong focus on accessible technology and women-led innovation.</p>
-<ol class="tl"><li><h4>Professional work, from 2023</h4><p>Websites, social media, digital and performance marketing, Meta advertising and AI automation, on projects including Dove, Pond’s, Medicube, Malik Dental Associates, Labels Islamabad, Khanzadi and MedAgency.</p></li><li><h4>Teaching</h4><p>Digital marketing, Meta advertising and AI automation training, plus free AI automation sessions for women who cannot afford professional courses.</p></li><li><h4>University and certifications</h4><p>Event management at the NUML Computer Science Society. Certified in IoT applications (IEEE CTSoc, UET Taxila), Cyber Security Fundamentals.</p></li><li><h4>Basirat, 2026</h4><p>Built as her final-year project with Muhammad Nauman Naeem and Muhammad Ahmer Roshan Mirza: scene narration, object detection, face recognition and emergency assistance, delivered through audio.</p></li></ol>
-<p class="ki">Through Basirat Tech she aims to deliver AI solutions, automation, web development and digital transformation services, and to take Basirat beyond the university project to the people who need it. She hopes to see more women become creators and leaders in technology.</p>
-<p class="li"><a class="btn" href="https://www.linkedin.com/in/syeda-komal-naqvi" target="_blank" rel="noopener">Connect on LinkedIn</a></p></div></div></section>
+<section id="founder" class="fd">
+<div class="fd-pic pv"><div class="fd-3d"><span class="fd-ring"></span><span class="fd-back"></span><img src="assets/founder.jpg" alt="Syeda Komal Naqvi, Founder and CEO of BasiraTech"><div class="fd-name"><b>Syeda Komal Naqvi</b><span>Founder and CEO</span></div><span class="fd-tag t1">AI agents</span><span class="fd-tag t2">Automation</span><span class="fd-tag t3">AI educator</span></div></div>
+<div class="fd-text pv"><small>Meet the founder</small><h2>An entrepreneur who builds.</h2><p>Syeda Komal Naqvi is the Founder and CEO of BasiraTech. As an entrepreneur, she starts with a real problem, turns it into a clear plan and brings people together to build it. She leads an AI automation team that builds agents for clinics, and she co-built Basirat with two teammates to give people who are blind more independence indoors.</p><p>With a computer science background, she is just as comfortable on the technical side. Her work includes AI agents and chatbots, voice-call workflows, n8n and WhatsApp automation, Shopify stores and SEO. She also teaches digital marketing and AI automation, and runs free online AI sessions for women who cannot afford courses.</p><a class="btn" href="https://www.linkedin.com/in/syeda-komal-naqvi" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
+</section>
 <div class="bt-mq rev" aria-hidden="true"><div>Built to help people ✦ Meet Basirat ✦ Built to help people ✦ Meet Basirat ✦ Built to help people ✦ Meet Basirat ✦ Built to help people ✦ Meet Basirat ✦ Built to help people ✦ Meet Basirat ✦ Built to help people ✦ Meet Basirat ✦ </div></div>
 <section id="team" class="st pv"><div class="st-body"><h2>Our Story</h2>
 <p>BasiraTech is a young tech venture. We build AI agents, automations, websites and mobile apps that solve everyday problems.</p>
 <p>Basirat, our indoor guide for people who are blind or visually impaired, shows what we care about: technology that helps people in real life.</p>
-<h2 class="mt">Meet the team</h2><div class="tm-grid"><figure style="--i:0"><img src="assets/img-d2d207b3.jpg" alt="Syeda Komal Naqvi" loading="lazy"><figcaption><b>Syeda Komal Naqvi</b><span>Founder &amp; CEO · Core Team</span></figcaption></figure><figure style="--i:1"><img src="assets/img-a41e5763.jpg" alt="Muhammad Nauman Naeem" loading="lazy"><figcaption><b>Muhammad Nauman Naeem</b><span>Core Team</span></figcaption></figure><figure style="--i:2"><img src="assets/img-05c2f942.jpg" alt="Muhammad Ahmer Roshan Mirza" loading="lazy"><figcaption><b>Muhammad Ahmer Roshan Mirza</b><span>Core Team</span></figcaption></figure><figure style="--i:3"><img src="assets/img-3c4e2fc6.jpg" alt="Syed Ali Raza Shah" loading="lazy"><figcaption><b>Syed Ali Raza Shah</b><span>Core Team</span></figcaption></figure><figure style="--i:4"><img src="assets/img-100a96ed.jpg" alt="Shawal Bashir" loading="lazy"><figcaption><b>Shawal Bashir</b><span>Core Team</span></figcaption></figure><figure style="--i:5"><img src="assets/img-99a80688.jpg" alt="Noreen Bibi" loading="lazy"><figcaption><b>Noreen Bibi</b><span>Core Team</span></figcaption></figure></div></div></section>
+<div class="st-people"><figure style="--i:0"><img src="assets/img-d2d207b3.jpg" alt="Syeda Komal Naqvi" loading="lazy"><figcaption><b><a href="https://www.linkedin.com/in/syeda-komal-naqvi" target="_blank" rel="noopener">Syeda Komal Naqvi</a></b><span>Founder &amp; CEO</span></figcaption></figure><figure style="--i:1"><img src="assets/img-a41e5763.jpg" alt="Muhammad Nauman Naeem" loading="lazy"><figcaption><b>Muhammad Nauman Naeem</b><span>Chief Technology Officer</span></figcaption></figure><figure style="--i:2"><img src="assets/img-05c2f942.jpg" alt="Muhammad Ahmer Roshan Mirza" loading="lazy"><figcaption><b>Muhammad Ahmer Roshan Mirza</b><span>Core Team</span></figcaption></figure><figure style="--i:3"><img src="assets/img-3c4e2fc6.jpg" alt="Syed Ali Raza Shah" loading="lazy"><figcaption><b>Syed Ali Raza Shah</b><span>Core Team</span></figcaption></figure><figure style="--i:4"><img src="assets/img-100a96ed.jpg" alt="Shawal Bashir" loading="lazy"><figcaption><b>Shawal Bashir</b><span>Core Team</span></figcaption></figure><figure style="--i:5"><img src="assets/img-99a80688.jpg" alt="Noreen Bibi" loading="lazy"><figcaption><b>Noreen Bibi</b><span>Core Team</span></figcaption></figure></div></div></section>
 <section class="support reveal watch"><h2>Help Basirat reach every blind person</h2><a class="btn white" href="https://wa.me/923490019446?text=I%20would%20like%20to%20support%20Basirat">Support Basirat</a></section>
 <section class="blk feat-sec" id="featured">
   <div class="wrap"><div class="head center rv"><h2>Featured Work</h2><p>Selected projects. Open any card for full details.</p></div><div class="feat-grid-cards" id="featGrid"></div></div>
 </section>
 
-<section class="blk" id="projects">
-  <div class="wrap">
-    <div class="head center rv"><h2>Our Work</h2><p>Browse the full project portfolio by language, or search by keyword.</p></div>
-    <div class="tools"><div class="search"><input type="search" id="q" placeholder="Search projects, technologies..." aria-label="Search projects"></div></div>
-    <div class="tabs" id="tabs" role="tablist" aria-label="Project language"></div>
-    <div class="panel"><p class="status" id="status" aria-live="polite"></p><div class="grid" id="grid"></div><div class="pager" id="pager"></div></div>
-  </div>
-</section>
-
-<section class="blk" id="faq"><div class="wrap faq"><div class="head center"><h2>Common questions</h2></div><details class="an"><summary>What can BasiraTech help with?</summary><p>Robotics, agentic AI, computer vision, language model fine-tuning, and simulation and data work.</p></details><details class="an"><summary>What is Basirat?</summary><p>Our accessibility app that helps visually impaired people understand indoor surroundings through voice.</p></details><details class="an"><summary>I only have an idea. Can I still get in touch?</summary><p>Yes. Describe the problem in the enquiry form and we can discuss it from there.</p></details><details class="an"><summary>How do I contact you?</summary><p>Use the form below, or call or WhatsApp +92 349 0019446.</p></details></div></section>
+<section class="blk" id="faq"><div class="wrap faq"><div class="head center"><h2>Common questions</h2></div><details class="an"><summary>What can BasiraTech help with?</summary><p>AI agents and chatbots, automations, websites, mobile apps, and SEO, AEO and GEO.</p></details><details class="an"><summary>What is Basirat?</summary><p>Our accessibility app that helps visually impaired people understand indoor surroundings through voice.</p></details><details class="an"><summary>I only have an idea. Can I still get in touch?</summary><p>Yes. Describe the problem in the enquiry form and we can discuss it from there.</p></details><details class="an"><summary>How do I contact you?</summary><p>Use the form below, or call or WhatsApp +92 349 0019446.</p></details></div></section>
 <section id="contact" class="ct pv">
 <div class="ct-info"><h2>Let’s build something useful.</h2><p>Tell us about the problem you want to solve. You can write to us here, send a WhatsApp message or email us. We are based in Islamabad, Pakistan.</p>
 <div class="ct-map" aria-hidden="true"><div class="ct-plane"><i></i><i></i><i></i></div><div class="ct-pin"><u></u></div><strong>Islamabad, Pakistan</strong></div>
-<p class="ct-mail"><a href="mailto:basiratechai@gmail.com">basiratechai@gmail.com</a></p><div class="ct-soc"><a href="https://www.instagram.com/basiratechai/" target="_blank" rel="noopener"><b>Instagram</b><span>@basiratechai</span><em>&#8599;</em></a><a href="https://www.facebook.com/profile.php?id=61597851755077" target="_blank" rel="noopener"><b>Facebook</b><span>Follow our page</span><em>&#8599;</em></a><a href="https://www.linkedin.com/company/kahx-tech/" target="_blank" rel="noopener"><b>LinkedIn</b><span>Company page</span><em>&#8599;</em></a></div></div>
+</div>
 <form class="ct-form" id="cform"><h3>Send us a message</h3>
 <label>Your name<input name="name" autocomplete="name" required></label>
 <label>What do you need?<select name="need"><option>AI agents and chatbots</option><option>Automations</option><option>A website</option><option>A mobile app</option><option>SEO, AEO and GEO</option><option>Basirat</option><option>Something else</option></select></label>
@@ -959,7 +917,7 @@ footer .fc{grid-template-columns:1fr 1fr}footer .fc>div:first-child,footer .fc>d
 </section>
 </main>
 <footer><div class="ft-cta"><div><b>Have a problem worth solving?</b><span>Tell us about it and we will reply soon.</span></div><a href="#contact">Start a project</a></div><div class="fc">
-<div><a class="brand" href="#home">Basira<span>Tech</span></a><p>Building Intelligence. Creating Impact. An AI and robotics company.</p><div class="fs"><a href="https://github.com/MuhammadNaumanNaeem/Baseerat-FYP" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a><a href="https://www.linkedin.com/company/kahx-tech/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a><a href="https://wa.me/923490019446" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a></div></div>
+<div><a class="brand" href="#home">Basira<span>Tech</span></a><p>Building Intelligence. Creating Impact. An AI and robotics company.</p><div class="fs"><a href="https://www.instagram.com/basiratechai/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61597851755077" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/kahx-tech/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a><a href="https://wa.me/923490019446" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a></div></div>
 <div><h4>Company</h4><a href="#team">About Us</a><a href="#team">Team</a></div>
 <div><h4>Explore</h4><a href="#services">Services</a><a href="#story">Basirat</a><a href="#contact">Contact</a></div>
 <div><h4>Contact</h4><a href="https://wa.me/923490019446">+92 349 0019446</a><a href="mailto:basiratechai@gmail.com">basiratechai@gmail.com</a></div></div>
@@ -1071,7 +1029,7 @@ function frame(ms){
  pose(t);
 }
 // per step: x (share of width), y (px), scale, tiltX, turnY, rollZ
-const POSE=[[0,0,.98,4,-22,0],[.02,0,1,6,24,-4],[-.02,0,1.04,4,-16,3],
+const POSE=[[0,520,.3,0,-180,0],[0,520,.3,0,-180,0],[0,520,.3,0,-180,0],
  [-.03,0,1.05,6,-18,0],[-.13,10,1.12,4,32,-9],[.05,0,.98,-4,-38,6],[-.08,70,1.08,48,0,-24],
  [-.11,0,1.2,0,22,4],[.02,0,1.04,10,-26,12],[.08,30,.82,8,42,-6],[-.04,0,1,4,-360-14,0]];
 let now=POSE[0].slice();
@@ -1083,7 +1041,7 @@ function pose(t){
  const [x,y,sc,rx,ry,rz]=now, fit=m?Math.min(.54,CH*.34/530):Math.min(1,(CH-130)/600);
  const bob=calm?0:Math.sin(t*1.4)*10, sway=calm?0:Math.sin(t*.9)*7+mx*22;
  const shake=!calm&&caps[act]?.dataset.k==='sos'?Math.sin(t*30)*(Math.sin(t*3)>0?1.6:0):0;
- rig.style.opacity=1;
+ rig.style.opacity=act>=3?1:0;
  let k2=fit,py=m?y*.15:y;
  if(m){const cp=caps[Math.max(0,act)],free=Math.max(90,cp.parentElement.offsetTop+cp.offsetTop-72-16);
   area=area&&!calm?area+(free-area)*.14:free;const use=Math.min(area,free+30);
@@ -1110,7 +1068,6 @@ $('#xpx').onclick=stop;addEventListener('keydown',e=>{if(e.key==='Escape'&&xp.cl
 (()=>{
 const panels=$$('.x-p');
 $$('.x-t .btn').forEach(a=>a.href='https://wa.me/923490019446?text='+encodeURIComponent('I would like to talk about '+a.dataset.s));
-panels.forEach(p=>p.insertAdjacentHTML('beforeend','<span class="demo-tag">Demo, not a real business</span>'));
 const D={};
 function reveal(el){el.querySelectorAll('[data-a]').forEach(x=>x.classList.toggle('on',+x.dataset.a<=el.n&&(!x.dataset.z||el.n<=+x.dataset.z)))}
 // each demo: steps = how many, ms = time on each step, draw = show step el.n
@@ -1216,154 +1173,19 @@ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const hasContact=()=>true;
 const contactUrl=(s,m)=>`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(m)}`;
 const RAW=[
-["Basira Voice Agent Backend","JavaScript","Backend / API",2026,"Node.js,Express,MongoDB,Vapi,Vercel","Server-side API for a voice AI agent. Covers AI integrations, voice processing, MongoDB operations, authentication and REST endpoints, and is set up for Vercel deployment."],
-["Smart AI Tool Finder","JavaScript","Web app",2026,"React,Node.js,Express,MongoDB","MERN web app for searching, filtering and comparing AI tools and resources. Built around fast, typo-tolerant search so people can find the right tool in a large catalog."],
 ["Code Sync","Dart","Mobile app",2026,"Flutter,Node.js,React,MongoDB,OpenAI","Full-stack Code Sync app: write, generate, copy and save code with real-time error detection. Flutter frontend, Node.js API and React admin panel for monitoring users and submissions."],
 ["Code Sync Server","JavaScript","Backend / API",2026,"Node.js,Express,MongoDB,OpenAI,JWT","REST API for Code Sync — error detection, JWT auth, user management and data for the Flutter app and admin panel."],
-["Smart Labor Hiring: Industry Dashboard","TypeScript","Admin panel",2026,"React,TypeScript,Responsive UI","Industry dashboard for Smart Labor Hiring — location-based textile labor platform with job, contract and worker oversight."],
-["Smart AI Tool Server 2.0","JavaScript","Backend / API",2026,"Node.js,Express,MongoDB","Second-generation backend for the AI tools directory, built with Node.js, Express and MongoDB."],
-["Smart Labor Hiring: Server","JavaScript","Backend / API",2026,"Node.js,Express,MongoDB,Firebase,JWT,Google Maps","Backend for Smart Labor Hiring: JWT auth, role-based accounts (Mills, Contractors, Workers), jobs, contracts, reviews, Google Maps matching and Firebase push notifications."],
-["Smart Labor Hiring System","Jupyter Notebook","Mobile app",2026,"Node.js,React,MongoDB,Admin dashboard","Location-based mobile platform that modernizes labor hiring in the textile industry — workers, contractors, mills, contracts and reviews."],
-["Smart AI Tool Admin Panel","JavaScript","Admin panel",2026,"Node.js,Express,Mongoose,SMTP","Admin panel for the AI tools directory. Manage tools and content with Node.js, Express and Mongoose."],
 ["Face Trace: Criminal Sketch AI","Jupyter Notebook","Machine learning",2026,"Flutter,Node.js,MongoDB,AI,Voice","AI criminal sketch system: text prompts, English/Urdu voice input and custom appearance attributes generate face sketches. Flutter app, Node.js API, MongoDB and admin panel."],
 ["Story Teller","Jupyter Notebook","Mobile app",2026,"Flutter,Node.js,MongoDB,OpenAI,Cloudinary","Magic Story — AI storytelling for kids: text, comic and video modes. Flutter frontend, OpenAI + DALL·E, Cloudinary media, auth and admin panel."],
 ["Magic Story Server","JavaScript","Backend / API",2026,"Node.js,Express,Mongoose,Cloudinary,OpenAI","Backend for Magic Story: story generation APIs, media storage with Cloudinary and MongoDB user/story data."],
-["Paper Checking ML Model","Jupyter Notebook","Machine learning",2026,"Python,OCR,Computer vision,Deep learning","Machine learning notebook that automatically evaluates exam papers for a Fundamentals of Programming course, using OCR and computer vision."],
-["Smart Labor Hub Web View","C++","Mobile app",2026,"Flutter,Dart,WebView","Flutter project that wraps the Smart Labor Hub web dashboard in an Android WebView."],
-["Virtue Mod Model Generation","Python","Machine learning",2026,"Python,Deep learning,Stable Diffusion,Gradio","Virtue Mod — offline, open-source AI image generator (Stable Diffusion XL). Prompt-focused workflow, minimal GPU needs (~4GB VRAM), Gradio UI, free and private."],
-["Code Sync Admin Panel","","Admin panel",2025,"React,MongoDB,Vercel","Admin panel for Code Sync. Monitor users, view submitted code and manage application data."],
-["Smart AI Tool Server","JavaScript","Backend / API",2025,"Node.js,Express,Mongoose,SMTP","Original backend for the AI tools directory. Search, filter and compare AI tools through a Node.js and Express API on MongoDB."],
-["Pharmacy Wholesaler Management System","JavaScript","Web app",2025,"React,Node.js,Express,Firebase","Full-stack app for wholesalers and retailers to manage products, orders and bulk deals. Sends email through Firebase SMTP."],
-["Sign Language Detection","Python","Machine learning",2025,"Python,Flask,React,TensorFlow,MediaPipe","ASL recognition with deep learning + computer vision: real-time sign detection, text/speech output, learn-ASL mode. React + Vite frontend, Flask + Keras/TensorFlow backend."],
-["Real-Time Fire Detection System","","Machine learning",2025,"Python,Streamlit,YOLOv8,MySQL","Detects fire in video streams and live camera feeds using YOLOv8 and computer vision, with a Streamlit interface."],
-["Police Management Server (PMS)","JavaScript","Backend / API",2025,"Node.js,Express,MongoDB,Cloudinary,SMTP","Backend for the Police Management System: officer tracking, attendance management and the command center web portal."],
-["Driving Simulator (Unity)","C#","Game",2025,"Unity,C#,Physics","Driving simulator with realistic car physics and controls. Originally built for VR, and also playable on a regular screen."],
-["Confera Video Conferencing","TypeScript","Web app",2025,"Next.js,TypeScript,WebRTC,Stream","Modern video calling app built with Next.js. Fast, responsive, real-time face-to-face meetings powered by WebRTC and Stream."],
-["SyncMeet Server","JavaScript","Backend / API",2025,"Node.js,Express,WebRTC","Server for the SyncMeet video calling app."],
-["Virtue Mod Web App","JavaScript","Web app",2025,"Node.js,Python,Admin panel,WebView","MERN web application for Virtue Mod, an offline, open-source and free image generator."],
-["POS and Inventory System","TypeScript","Web app",2025,"Next.js,React,Supabase","Point of sale and inventory system built with Next.js, React and Supabase. Manages products, customers, orders and transactions."],
-["Food Order Management System","JavaScript","Web app",2025,"Node.js,React,Firebase","Full-stack platform that streamlines online food ordering, built for performance, scalability and ease of use."],
-["Food Order System: Restaurant Side","JavaScript","Web app",2025,"React,Firebase,Firestore,SMTP","Restaurant-side portal of the food ordering platform. Real-time orders backed by Firestore, with animated UI and email notifications."],
-["Food Order System: Admin Panel","JavaScript","Admin panel",2025,"Node.js,Express,SMTP,Authentication","Admin panel for the food ordering platform, with authentication and email."],
-["Police Management System","TypeScript","Web app",2025,"Node.js,TypeScript,MongoDB,Bootstrap","Full-stack solution that digitizes police operations, including real-time officer tracking, attendance management and a web portal for command centers."],
-["Police Management System: Server","JavaScript","Backend / API",2025,"Node.js,Express,MongoDB,JWT","REST API for the Police Management System with JWT authentication, on Express and Mongoose."],
-["Skillsync AI Interviewer","TypeScript","Web app",2025,"React,TypeScript,Flutter,Node.js","Cross-platform web and Flutter app that changes hiring with AI-powered voice interviews, smart analysis and real-time job scraping. Includes camera and face recognition features."],
-["Police Management Mobile App","Dart","Mobile app",2025,"Flutter,Node.js,Google Maps API","Flutter app for the Police Management System. Real-time officer tracking with Google Maps and attendance management."],
-["Basira AI Interviewer","TypeScript","Web app",2025,"MERN,Flutter,TypeScript,AI","Cross-platform MERN web and Flutter app for AI-powered voice interviews, smart analysis and real-time job scraping."],
-["Food Order System: Server","JavaScript","Backend / API",2025,"Node.js,Express,Firebase,SMTP","Node.js backend for restaurant order management, with real-time updates through Firebase and SMTP email."],
-["Customer Reviews Analysis Scraper","Python","Machine learning",2025,"Python,Flask,NLP,MongoDB","Scrapes customer reviews from platforms like Amazon, eBay and Yelp, then analyzes them with natural language processing and machine learning."],
-["Multi Beauty Salon Web App","JavaScript","Web app",2025,"React,Firebase,Admin dashboard","Salon management system for a single salon or a multi-salon business, with a responsive React interface and an admin dashboard."],
-["Glam The Girl Admin Panel","JavaScript","Admin panel",2025,"Node.js,Express,Firebase,JWT","Admin panel for the Glam The Girl beauty salon management system."],
-["Multi Salon Portal","JavaScript","Web app",2025,"React,Node.js,Firebase,Vercel","Salon portal hosted on Vercel that can also be rendered inside Android apps through a WebView."],
-["AI Interviewer Server","HTML","Backend / API",2025,"Node.js,Express,Web scraping","Node.js server for the Basira AI Interviewer."],
-["Skincare Recommendation WebView","JavaScript","Machine learning",2025,"React,Node.js,Python,NLP","AI and NLP based skincare recommendation system for the Glam The Girl salon app."],
-["Virtue Mod Admin Panel","JavaScript","Admin panel",2025,"Node.js,MongoDB,Express","Node.js admin panel and server for Virtue Mod."],
-["Email Service (SMTP)","JavaScript","Backend / API",2025,"Node.js,Firebase,SMTP,Vercel","Small SMTP email API used by the Glam The Girl project and hosted on Vercel."],
-["VirtueMod Server","JavaScript","Backend / API",2025,"Node.js,Express,Mongoose,JWT","Backend for Virtue Mod with JWT authentication and SMTP email."],
-["Reviews Scraper Backend Server","JavaScript","Backend / API",2025,"Node.js,Python,Flask,MongoDB","Backend for a customer reviews analysis tool that scrapes, analyzes and visualizes customer reviews with NLP and machine learning."],
-["POS and Inventory System (Laravel)","","Web app",2025,"Laravel,Vue.js,Tailwind CSS,MySQL","Free point-of-sale system built with Laravel, Tailwind CSS and Vue.js, with accounting and inventory tools."],
-["School Management System (React Native)","JavaScript","Mobile app",2025,"React Native,Firebase,Firestore","Mobile app for schools with separate access for admins, teachers and students, built on React Native and Firebase."],
-["School Management System (PHP)","PHP","Web app",2025,"PHP,MySQL,Composer","Complete school management system that automates student records, attendance and grades. Suits small to medium-sized schools."],
-["Inventory Management System (PHP)","PHP","Web app",2025,"PHP,MySQL,phpMyAdmin","Inventory system to manage products, stock, suppliers and sales, with point-of-sale features."],
-["Restaurant Management System (PHP)","PHP","Web app",2025,"PHP,Composer,MySQL","Restaurant system for managing food orders, menus, staff and customer data."],
-["Inventory Management System (Laravel)","Blade","Web app",2025,"PHP,Laravel,MySQL","All-in-one inventory solution that streamlines sales and stock tracking, with a clean, user-friendly interface."],
-["Base64 File Encoder","","Web app",2025,"JavaScript,HTML,Vercel","Browser tool that encodes files as Base64, deployable on Vercel."],
-["Anatomy 3D Mobile App","JavaScript","Mobile app",2025,"React Native,Node.js,MongoDB,Blender","Mobile app that makes learning human anatomy interactive, with a 3D model interface and quizzes."],
-["Anatomy App Server","JavaScript","Backend / API",2025,"Node.js,Express,MongoDB","Node.js backend for the Anatomy app. Handles real-time data, email services and backend operations."],
-["Attendance System with Face Recognition","Python","Machine learning",2025,"Python,Flask,React,Firebase,Face recognition","Real-time attendance via face recognition — no manual roll call. Secure Firebase auth, React UI, fast logging for schools, offices and institutions."],
-["PHP POS, Inventory and HRM","Vue","Web app",2025,"PHP,Vue.js,MySQL","All-in-one business system covering sales, inventory tracking and HR tasks."],
-["AI Inventory Management (Django)","HTML","Machine learning",2025,"Python,Django,NLP,ML,SQL","AI inventory system: demand trends, NLP insights, low-stock alerts, interactive dashboards and predictive analytics. Django backend with ML models."],
-["Criminal Detection Web App","Jupyter Notebook","Machine learning",2025,"Python,Django,TensorFlow,OpenCV,Google Maps","Real-time criminal detection from webcam/video, face matching, Google Maps location pins, SMTP alerts and admin panel for profiles and reports."],
-["AutoInven Management System","HTML","Web app",2025,"Python,NLP,Bootstrap,JavaScript","Inventory solution that simplifies stock management and keeps stakeholders informed."],
-["Crime News Topic Modeling","Jupyter Notebook","Machine learning",2025,"Python,NLP,LDA,Jupyter","Topic modeling on crime-related news articles from New York City using Latent Dirichlet Allocation and Mallet's LDA model."],
-["Friendship Verse","JavaScript","Website",2025,"Node.js,HTML,CSS,Vercel","Interactive web page for sending friendship messages to someone special. Responsive and deployed on Vercel."],
-["Happy Verse","JavaScript","Website",2025,"Node.js,HTML,CSS,Vercel","Interactive web page for sending love messages to someone special. Responsive and deployed on Vercel."],
-["Customer Review Analysis (Flask)","HTML","Machine learning",2025,"Python,Flask,NLP,MongoDB","Scrape and analyze product reviews (Amazon and more): sentiment NLP, CRUD reviews, auth, charts and admin tools. Flask + MongoDB."],
-["Anatomy Admin Panel","JavaScript","Admin panel",2024,"Node.js,React,MongoDB","Admin panel for the Anatomy app. Administrators manage quizzes and other content."],
-["Correlation Coefficient Calculator","JavaScript","Web app",2024,"Node.js,Express,Statistics,Vercel","Web app that calculates the correlation coefficient, runs linear regression and predicts y for a given x."],
-["Bluetooth Chat App","Kotlin","Mobile app",2024,"Kotlin,Java,Android,Bluetooth","Android chat app that uses Bluetooth for real-time, device-to-device communication."],
-["E-Commerce with ERP and CRM Admin","JavaScript","Web app",2024,"C# MVC,.NET,Entity Framework,SQL Server","Full e-commerce + ERP: catalog, cart, orders, payments; admin for sales/purchases, vendors, customers, inventory, GRN, taxes, roles and reports. C# MVC + EF."],
-["Car Pooling App","Dart","Mobile app",2024,"Flutter,React Native,Firebase,Google Maps","Ride-sharing app: find rides, Google Maps, OTP auth, driver/rider modes, geo polygons. Flutter user app + React Native admin dashboard."],
-["Health Assistant (Android)","Java","Mobile app",2024,"Java,Kotlin,SQLite","Android health assistant app with local SQLite storage."],
-["Smart Check-In (Android)","Java","Mobile app",2024,"Java,Kotlin,SQLite","Android app for attendee management that improves efficiency with smart check-in."],
-["Currency Converter (Android)","Java","Mobile app",2024,"Java,Android Studio","Simple, efficient currency converter for Android with real-time exchange rates across multiple currencies."],
-["Daily Expense Tracker (Android)","Java","Mobile app",2024,"Java,Kotlin,SQLite","Android app to track income, expenses and spending habits in one place."],
-["Inventory System (Android, SQLite)","Java","Mobile app",2024,"Java,Android,SQLite","Lightweight Android app to track, manage and organize stock, using local SQLite storage."],
-["E-Commerce MERN Website","JavaScript","Web app",2024,"MongoDB,Express,React,Node.js,Redux,JWT","MERN store with shopper cart, reviews, seller dashboard, admin panel, JWT roles and analytics charts. Built as a full software design project."],
-["Helmet Detection System","Python","Machine learning",2024,"Python,OpenCV,TensorFlow,Flutter","Real-time helmet detection that identifies riders without helmets to improve road safety. Integrates with a Flutter app."],
-["AI Inventory Trends Model","","Machine learning",2024,"Python,NLP,Jupyter","AI-powered model that tracks, manages and predicts inventory trends."],
-["Picture AI","Dart","Mobile app",2024,"Flutter,Node.js,MongoDB,OpenAI","Mobile app that generates AI images from text prompts, built with Flutter, Node.js, MongoDB and OpenAI models."],
-["Carit Car Auction (Notebook)","Jupyter Notebook","Machine learning",2024,"Python,Django,Machine learning","Machine learning code behind Carit, a car verification and auction bidding platform with price prediction."],
-["Criminal Detection Model","Jupyter Notebook","Machine learning",2024,"Python,Face recognition,Jupyter","Machine learning model that identifies and tracks criminals using image analysis."],
-["Anatomy Quiz NLP Model","Jupyter Notebook","Machine learning",2024,"Python,NLP,Deep learning,JSON","Quiz powered by NLP that trains a model to understand written answers."],
-["Carit Car Auction Web App","CSS","Web app",2024,"Python,Django,Machine learning","Django web app to manage, verify and bid for cars, with real-time car verification and price prediction."],
-["Bitcoin Price Prediction (SimRank)","Jupyter Notebook","Machine learning",2024,"Python,SimRank,Jupyter","Bitcoin price prediction using the SimRank algorithm."],
-["Car Price Prediction","Jupyter Notebook","Machine learning",2024,"Python,Machine learning,Jupyter","Machine learning car price prediction web application, from a semester course."],
-["ChatGPT Clone","TypeScript","Web app",2024,"React,Node.js,TypeScript,OpenAI","Chat app in the style of ChatGPT built with a React front end and a Node.js backend."],
-["Social Networks Analysis","HTML","Academic",2024,"HTML,Social network analysis","Course project on social network analysis."],
-["Web Development Project","CSS","Website",2024,"HTML,CSS,JavaScript","Web development course project."],
-["Compiler Construction Project","Jupyter Notebook","Academic",2024,"Scanner,LL(1) parser,Parse tree","Scanner and LL(1) parser for a given grammar, with input buffer and parse tree."],
-["Design Patterns Project (OOARD 2.0)","HTML","Academic",2024,"Facade,Singleton,Builder,Factory","Enhanced object-oriented analysis and design project that applies the Facade, Singleton, Builder, Factory and Abstract Factory patterns."],
-["CO2 Home Savers","HTML","Website",2023,"HTML,CSS,JavaScript","Website built for an international client."],
-["Admin Panel Template","JavaScript","Admin panel",2023,"JavaScript,HTML,CSS","Reusable admin panel design for web applications."],
-["Bitcoin Price Prediction (Python)","","Academic",2023,"Python,Algorithms","Bitcoin price prediction algorithm from a design and analysis of algorithms course."],
-["Travel Agency Web App","JavaScript","Web app",2023,"JavaScript,Admin dashboard","Travel agency web application with a professional admin dashboard."],
-["Summit Mobile App","Dart","Mobile app",2023,"Flutter,Dart","Flutter mobile app built for university students."],
-["FITFAT Fitness App","Dart","Mobile app",2023,"Flutter,Dart","Fitness mobile app built with Flutter."],
-["Design Patterns Project 3","C#","Academic",2023,"C#,Design patterns","Design patterns course project in C#."],
-["Design Patterns Project 2","C#","Academic",2023,"C#,Design patterns","Design patterns course project in C#."],
-["Design Patterns Project 1","C#","Academic",2023,"C#,Design patterns","Design patterns course project in C#."],
-["News Website","HTML","Website",2023,"HTML,CSS,JavaScript,Bootstrap,jQuery","News website built with HTML, CSS, JavaScript, Bootstrap and jQuery."],
-["Company Website Template","HTML","Website",2023,"HTML,CSS,JavaScript,Bootstrap,jQuery","Company website built for a software house."],
-["NFA and DFA Implementation","C#","Academic",2023,"C#,Automata theory","Implementation of NFA and DFA for a theory of automata course."],
-["E-Donation App","Dart","Mobile app",2023,"Flutter,Firebase","Mobile donation app built with Flutter and Firebase."],
-["Computer Controlling and Detection System","C#","Desktop app",2022,"C#,Windows,Operating systems","Console system for controlling and detecting computer details, built for an operating systems course."],
-["Supermart Management System","C#","Desktop app",2023,"C#,WinForms","Windows desktop app for supermarket inventory and operations."],
-["Inventory Management System (ASP.NET)","JavaScript","Web app",2023,"ASP.NET,C#","Inventory management system built with ASP.NET and C#."],
-["Blood Bank System","C#","Desktop app",2022,"C#,WinForms","Blood bank management system built as a Windows Forms application."],
-["A* Algorithm (AI)","C#","Academic",2022,"C#,A*,Artificial intelligence","A* pathfinding algorithm built for an artificial intelligence course."],
-["Real Estate Management System","HTML","Web app",2022,"HTML,OOAD","Real estate management system from an object-oriented analysis and design course."],
-["Client-Server System (Parallel Programming)","C#","Desktop app",2022,"C#,Parallel programming","GUI client-server system that runs across multiple machines, for a parallel and distributed programming course."],
-["Scientific Calculator","C#","Academic",2022,"C#,Console","Scientific calculator built as a C# console application."],
-["Tic Tac Toe (C# Console)","C#","Game",2022,"C#,Console","Tic Tac Toe game in a C# console app, using methods, conditions, loops, arrays and switch statements."],
-["DOW Hospital Website","HTML","Website",2022,"HTML,CSS,JavaScript,Bootstrap,jQuery","Hospital website built with HTML, CSS, JavaScript, Bootstrap and jQuery."],
-["Bank Management System","Jupyter Notebook","Academic",2022,"Python,OOP,Jupyter","Bank management system in a Python notebook, using classes and methods."],
-["DOW Hospital Management System","C#","Desktop app",2022,"C#,.NET,SQL Server","Windows hospital management system built in C# (.NET) and connected to SQL Server."],
-["IICT Practice Website","CSS","Website",2022,"HTML,CSS,JavaScript,Bootstrap","Simple static website built for practice with HTML, CSS, JavaScript and Bootstrap."],
-["Inventory Management (Python Tkinter)","Jupyter Notebook","Desktop app",2022,"Python,Tkinter","GUI-based inventory management system built with Python Tkinter."],
-["Speech Recognition Computer Controller","C#","Desktop app",2022,"C#,Speech recognition","System that controls a computer and detects its details with speech recognition."],
-["A* Algorithm (Data Structures)","C#","Academic",2022,"C#,A*,Data structures","Implementation of the A* algorithm for a data structures and algorithms course."],
-["Playfair Cipher","Jupyter Notebook","Academic",2022,"Python,Cryptography","Playfair cipher, a digraph substitution cipher, built for a discrete mathematics course."],
-["Skill Bridge","JavaScript","Web app",2025,"JavaScript,Node.js,Web","Skill Bridge platform for connecting skills, learning and opportunities — modern web application stack."],
-["Labor Hub Dashboard Server","JavaScript","Backend / API",2026,"Node.js,Express,MongoDB","Server for the Smart Labor Hub industry dashboard — client backend powering the web admin and Flutter WebView."],
-["Shopify Mahcart Store","JavaScript","Website",2024,"Shopify,AI chatbot,Theme","Shopify startup store with a polished theme, AI chatbot and social media integrations for automated commerce."],
-["Basira Ecommerce WordPress","PHP","Website",2023,"WordPress,WooCommerce,PHP","WordPress e-commerce store built as a startup project with theme customization and storefront setup."],
-["BasiraTech WordPress Site","PHP","Website",2025,"WordPress,PHP,Custom theme","Company website configuration for BasiraTech — WordPress theme, plugins and custom development."],
-["SQL Injection Lab (SQLMap)","Python","Academic",2025,"Python,SQLMap,Security","Academic security lab using SQLMap to detect and understand SQL injection flaws on database-backed apps."],
-["SuperMart MySQL Database","HTML","Academic",2022,"MySQL,Database design,SQL","Supermarket database project for DBMS course — schema design, queries and relational modeling on MySQL."],
-["Inventory System (OOAD)","HTML","Academic",2022,"MVC,OOAD,Inventory","Inventory management MVC project from Object-Oriented Analysis and Design course."],
-["Car Showroom SQL System","HTML","Academic",2022,"SQL Server,TSQL,DBMS","Car showroom management system on Microsoft SQL Server for Database Management System course."],
-["Face Recognition (Numerical Computing)","Python","Academic",2023,"Python,Face recognition,Numerical computing","Face recognition practice project built during Numerical Computing course."],
-["RFID Attendance (Arduino)","C#","Academic",2022,"Arduino,RFID,Hardware","Hardware RFID attendance system with Arduino for Computer Architecture course."],
-["Hospital Network (Cisco VLSM)","HTML","Academic",2024,"Cisco Packet Tracer,VLSM,Networking","Hospital network design using VLSM on Cisco Packet Tracer for data communication course."],
-["Assembly Calculator","C#","Academic",2022,"Assembly,COAL","Calculator in assembly language for Computer Organization and Assembly Language course."],
-["Assembly Quiz System","C#","Academic",2022,"Assembly,COAL,Quiz","Quiz management system in assembly language for COAL course."],
-["Thesis with ML","Jupyter Notebook","Academic",2023,"Python,Machine learning,Thesis","Machine learning thesis work prepared for an international university student during remote study."],
-["Light Following Car","C#","Academic",2022,"Hardware,Digital logic","Light-following car hardware project for Digital Logic and Design course."],
-["Fire Alarm Circuit","HTML","Academic",2022,"Electronics,Multisim","Fire alarm circuit designed in Multisim for Basic Electronics course."]
+["Virtue Mod Model Generation","Python","Machine learning",2026,"Python,Deep learning,Stable Diffusion,Gradio","Virtue Mod — offline, open-source AI image generator (Stable Diffusion XL). Prompt-focused workflow, minimal GPU needs (~4GB VRAM), Gradio UI, free and private."]
 ];
 const LANGS=["TypeScript","JavaScript","Dart","Jupyter Notebook","C++","Python","C#","HTML","PHP","Blade","Vue","Kotlin","Java","CSS"];
 const COLORS={"TypeScript":"#3178c6","JavaScript":"#e3b81a","Dart":"#00a99d","Jupyter Notebook":"#da5b0b","C++":"#f34b7d","Python":"#3572a5","C#":"#178600","HTML":"#e34c26","PHP":"#6a78b8","Blade":"#f7523f","Vue":"#41b883","Kotlin":"#a97bff","Java":"#b07219","CSS":"#6b4bb0","":"#8a94a6"};
 const color=l=>COLORS[l]||COLORS[""];
 
 /* Featured projects + rich modal details (from real repo READMEs) */
-const FEATURED=new Set([
-  "Code Sync","Code Sync Server","Face Trace: Criminal Sketch AI","Story Teller","Magic Story Server",
-  "Virtue Mod Model Generation","Sign Language Detection","Smart Labor Hiring: Server","Smart Labor Hiring System",
-  "Attendance System with Face Recognition","AI Inventory Management (Django)","Criminal Detection Web App",
-  "Customer Review Analysis (Flask)","E-Commerce with ERP and CRM Admin","Car Pooling App","E-Commerce MERN Website",
-  "Real-Time Fire Detection System","Police Management System"
-]);
+const FEATURED=new Set(["Code Sync", "Code Sync Server", "Face Trace: Criminal Sketch AI", "Story Teller", "Magic Story Server", "Virtue Mod Model Generation"]);
 const DETAILS={
   "Code Sync":{
     overview:"Full-stack Code Sync app: write, generate, copy and save code with real-time error detection. Flutter frontend, Node.js backend, and a React/Node admin panel to monitor users and submissions.",
@@ -1461,26 +1283,6 @@ const projects=RAW.map(([name,lang,cat,year,tags,desc],id)=>({
   featured:FEATURED.has(name),
   details:DETAILS[name]||null
 })).sort((a,b)=>(b.featured-a.featured)||b.year-a.year||a.id-b.id);
-/* ---------- Projects ---------- */
-let cat="All",q="",page=1;
-const match=p=>!q||(p.name+" "+p.desc+" "+p.cat+" "+p.lang+" "+p.tags.join(" ")).toLowerCase().includes(q);
-const cntFor=c=>projects.filter(p=>(c==="All"||p.lang===c)&&match(p)).length;
-function render(){
- const list=projects.filter(p=>(cat==="All"||p.lang===cat)&&match(p));
- const pages=Math.max(1,Math.ceil(list.length/CONFIG.pageSize));if(page>pages)page=pages;
- const sl=list.slice((page-1)*CONFIG.pageSize,page*CONFIG.pageSize);
- $("tabs").innerHTML=["All",...LANGS].map(n=>`<button class="tab" role="tab" data-c="${n}" aria-selected="${n===cat}">${n==="All"?"":`<span class="dot" style="--c:${color(n)}"></span>`}${n}<span class="cnt">${cntFor(n)}</span></button>`).join("");
- $("status").textContent=`${list.length} ${list.length===1?"project":"projects"}`+(cat!=="All"?` in ${cat}`:"")+(q?` matching "${q}"`:"");
- $("grid").innerHTML=sl.length?sl.map((p,i)=>`<button class="card${p.featured?" featured":""}" data-id="${p.id}" style="--c:${color(p.lang)};--i:${i*.04}s" aria-label="View details: ${esc(p.name)}">${p.featured?`<span class="ribbon">Featured</span>`:""}<span class="meta"><span class="lg"><span class="dot" style="--c:${color(p.lang)}"></span>${esc(p.lang||"Other")}</span><span>${esc(p.cat)}, ${p.year}</span></span><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><span class="foot">${p.tags.slice(0,3).map(t=>`<span class="pill">${esc(t)}</span>`).join("")}</span></button>`).join(""):`<div class="empty">No projects match. Try another type or clear the search, or ask us about a custom solution.</div>`;
- if(list.length<=CONFIG.pageSize){$("pager").innerHTML="";return}
- const from=(page-1)*CONFIG.pageSize+1,to=Math.min(page*CONFIG.pageSize,list.length);
- $("pager").innerHTML=`<span class="info">Projects ${from} to ${to} of ${list.length}</span><div class="pages"><button class="pg" data-p="${page-1}" ${page===1?"disabled":""}>Prev</button>${Array.from({length:pages},(_,i)=>i+1).map(x=>`<button class="pg ${x===page?"on":""}" data-p="${x}" aria-label="Page ${x}">${x}</button>`).join("")}<button class="pg" data-p="${page+1}" ${page===pages?"disabled":""}>Next</button></div>`;
-}
-$("tabs").addEventListener("click",e=>{const t=e.target.closest(".tab");if(!t)return;cat=t.dataset.c;page=1;render()});
-$("q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();page=1;render()});
-$("pager").addEventListener("click",e=>{const b=e.target.closest(".pg");if(!b||b.disabled)return;page=+b.dataset.p;render();$("tabs").scrollIntoView({behavior:reduce?"auto":"smooth"})});
-$("grid").addEventListener("click",e=>{const c=e.target.closest(".card");if(c)openModal(+c.dataset.id)});
-
 const modal=$("modal");let last=null;
 function openModal(id){
  const p=projects.find(x=>x.id===id);if(!p)return;last=document.activeElement;
@@ -1525,7 +1327,6 @@ $("mBuy").addEventListener("click",()=>{if(!hasContact())modal.close()});
  el.addEventListener("click",e=>{const c=e.target.closest(".feat-card");if(c)openModal(+c.dataset.id)});
  el.addEventListener("pointermove",e=>{const c=e.target.closest(".feat-card");if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")});
 })();
-render();
 })();</script>
 <script>(()=>{
 const all=s=>[...document.querySelectorAll(s)];
@@ -1541,12 +1342,9 @@ li.forEach(x=>so.observe(x));li[0]&&li[0].classList.add('on');
 /* project picker */
 const b=all('.pk-tabs button'),out=document.querySelector('.pk-out p');
 b.forEach(x=>x.addEventListener('click',()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x));if(out)out.textContent=x.dataset.d}));
-/* hero video: 3D tilt follows pointer */
-const box=document.getElementById('h3d');
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)addEventListener('pointermove',e=>{box.style.setProperty('--ry',(e.clientX/innerWidth-.5)*24+'deg');box.style.setProperty('--rx',(.5-e.clientY/innerHeight)*14+'deg')},{passive:true});
 /* chatbot */
 const $=id=>document.getElementById(id),log=$('clog');
-const A=[[/basirat|blind|app/i,'Basirat is our Android app that helps blind and visually impaired people understand indoor surroundings by voice.'],[/service|build|robot|agent|web|vision/i,'We work on robotics, agentic AI, computer vision, LLM fine-tuning, and simulation and data.'],[/project|work|portfolio/i,'Browse our work in the Projects section: search by keyword or filter by language.'],[/price|cost|quote|time/i,'Price and timeline depend on scope. Share your idea on WhatsApp and we will discuss it.'],[/contact|whatsapp|email|phone|call/i,'WhatsApp or call +92 349 0019446, or email basiratechai@gmail.com.'],[/^\s*(hi|hello|hey|salam|assalam)/i,'Hello! Ask me about Basirat, our services, projects or contact details.']];
+const A=[[/basirat|blind|app/i,'Basirat is our Android app that helps blind and visually impaired people understand indoor surroundings by voice.'],[/service|build|agent|web|automat|seo/i,'We build AI agents and chatbots, automations, websites and mobile apps, and help with SEO, AEO and GEO.'],[/project|work|portfolio/i,'See selected projects in the Featured Work section.'],[/price|cost|quote|time/i,'Price and timeline depend on scope. Share your idea on WhatsApp and we will discuss it.'],[/contact|whatsapp|email|phone|call/i,'WhatsApp or call +92 349 0019446, or email basiratechai@gmail.com.'],[/^\s*(hi|hello|hey|salam|assalam)/i,'Hello! Ask me about Basirat, our services, projects or contact details.']];
 const say=(t,me)=>{const p=document.createElement('p');p.textContent=t;if(me)p.className='me';log.append(p);log.scrollTop=log.scrollHeight};
 const ask=t=>{say(t,1);setTimeout(()=>{const m=A.find(r=>r[0].test(t));if(m)return say(m[1]);const a=document.createElement('a');a.href='https://wa.me/923490019446?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener';a.textContent='I don’t have that answer. Send your question on WhatsApp.';log.append(a);log.scrollTop=log.scrollHeight},450)};
 ['What is Basirat?','Your services','Show projects','Contact'].forEach(q=>{const x=document.createElement('button');x.type='button';x.textContent=q;x.onclick=()=>ask(q);$('cq').append(x)});
